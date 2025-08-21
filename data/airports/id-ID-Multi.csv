@@ -1,31 +1,9 @@
-text,iata_code,language,city,airport_name,country
-Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta kota,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta kota,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta kota,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-kota Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-kota Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-kota Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta utama,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta utama,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta utama,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta internasional,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta internasional,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta internasional,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandar udara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandar udara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-bandar udara Jakarta,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta airport,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta airport,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta airport,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta city,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta city,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
-Jakarta city,JKTA,id,Jakarta,Custom Jakarta City Code,Indonesia
+iata_code,city,airport_name
+JKTA,Jakarta,Jakarta City
+JKTA,Jakarta,Jakarta Metropolitan Area
+JKTA,Jakarta,DKI Jakarta
+JKTA,Jakarta,Jakarta Capital Region
+JKTA,Jakarta,Greater Jakarta
+JKTA,Jakarta,Jakarta City Code
+JKTA,Jakarta,Jakarta General Code
+JKTA,Jakarta,Custom Jakarta City Code

@@ -1,0 +1,653 @@
+2025-08-21 18:06:45,881 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:06:45,881 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/multilingual_airport_iata.csv
+2025-08-21 18:06:45,881 - __main__ - ERROR - Error loading data: [Errno 2] No such file or directory: '/Users/macbookprom1/Workspace/search/multilingual_airport_iata.csv'
+2025-08-21 18:07:01,220 - __main__ - INFO - Found 4 CSV files for language 'id':
+2025-08-21 18:07:01,220 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:07:01,220 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:07:01,220 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:07:01,220 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:07:01,221 - __main__ - INFO -   - id-ID-Multi.csv: 1 entries
+2025-08-21 18:07:01,222 - __main__ - INFO -   - id-ID.csv: 239 entries
+2025-08-21 18:07:01,222 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:07:01,223 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:07:01,229 - __main__ - INFO - Combined 4 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:07:01,229 - __main__ - INFO - Total entries: 263 (263 from individual files)
+2025-08-21 18:07:01,229 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:07:01,229 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:07:01,230 - __main__ - INFO - Loaded 263 samples
+2025-08-21 18:07:01,230 - __main__ - ERROR - Error loading data: 'language'
+2025-08-21 18:08:41,284 - __main__ - INFO - Found 5 CSV files for language 'id':
+2025-08-21 18:08:41,284 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:08:41,284 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:08:41,284 - __main__ - INFO -   - id-combined-temp.csv
+2025-08-21 18:08:41,284 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:08:41,284 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:08:41,285 - __main__ - INFO -   - id-ID-Multi.csv: 1 entries
+2025-08-21 18:08:41,286 - __main__ - INFO -   - id-ID.csv: 239 entries
+2025-08-21 18:08:41,286 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:08:41,287 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:08:41,287 - __main__ - INFO -   - id-combined-temp.csv: 263 entries
+2025-08-21 18:08:41,294 - __main__ - INFO - Combined 5 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:08:41,294 - __main__ - INFO - Total entries: 526 (526 from individual files)
+2025-08-21 18:08:41,295 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:08:41,295 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:08:41,295 - __main__ - INFO - Loaded 526 samples
+2025-08-21 18:08:41,295 - __main__ - INFO - Language: id
+2025-08-21 18:08:41,295 - __main__ - INFO - Unique IATA codes: 263
+2025-08-21 18:08:41,296 - __main__ - INFO - Generated 1052 training samples from 2 text columns
+2025-08-21 18:08:41,297 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:08:41,297 - __main__ - INFO -   JKTA: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PNK: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PPR: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PSJ: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PSU: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PWL: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   PXA: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   RAQ: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   RDE: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO -   RGT: 4 samples
+2025-08-21 18:08:41,297 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:09:10,485 - __main__ - INFO - Found 5 CSV files for language 'id':
+2025-08-21 18:09:10,485 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:09:10,485 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:09:10,485 - __main__ - INFO -   - id-combined-temp.csv
+2025-08-21 18:09:10,485 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:09:10,485 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:09:10,486 - __main__ - INFO -   - id-ID-Multi.csv: 1 entries
+2025-08-21 18:09:10,487 - __main__ - INFO -   - id-ID.csv: 239 entries
+2025-08-21 18:09:10,487 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:09:10,488 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:09:10,488 - __main__ - INFO -   - id-combined-temp.csv: 526 entries
+2025-08-21 18:09:10,494 - __main__ - INFO - Combined 5 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:09:10,494 - __main__ - INFO - Total entries: 789 (789 from individual files)
+2025-08-21 18:09:10,494 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:09:10,494 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:09:10,495 - __main__ - INFO - Loaded 789 samples
+2025-08-21 18:09:10,495 - __main__ - INFO - Language: id
+2025-08-21 18:09:10,495 - __main__ - INFO - Unique IATA codes: 263
+2025-08-21 18:09:10,495 - __main__ - INFO - Generated 1578 training samples from 2 text columns
+2025-08-21 18:09:10,495 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:09:10,495 - __main__ - INFO -   JKTA: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PNK: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PPR: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PSJ: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PSU: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PWL: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   PXA: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   RAQ: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   RDE: 6 samples
+2025-08-21 18:09:10,495 - __main__ - INFO -   RGT: 6 samples
+2025-08-21 18:09:10,496 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:09:10,499 - __main__ - INFO - Training samples: 1262
+2025-08-21 18:09:10,500 - __main__ - INFO - Testing samples: 316
+2025-08-21 18:09:10,500 - __main__ - INFO - Number of classes: 263
+2025-08-21 18:09:10,500 - __main__ - INFO - Creating model configurations
+2025-08-21 18:09:10,500 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:09:10,500 - __main__ - INFO - Training models...
+2025-08-21 18:09:10,500 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:09:11,737 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.9051
+2025-08-21 18:09:11,737 - __main__ - INFO - naive_bayes_tfidf - CV: 0.7583 ± 0.0192
+2025-08-21 18:09:11,737 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.9430
+2025-08-21 18:09:11,737 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.9620
+2025-08-21 18:09:11,737 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:09:13,651 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.9051
+2025-08-21 18:09:13,651 - __main__ - INFO - logistic_regression_tfidf - CV: 0.7528 ± 0.0175
+2025-08-21 18:09:13,651 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.9430
+2025-08-21 18:09:13,651 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.9620
+2025-08-21 18:09:13,651 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:09:15,126 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.9367
+2025-08-21 18:09:15,126 - __main__ - INFO - random_forest_tfidf - CV: 0.7908 ± 0.0137
+2025-08-21 18:09:15,126 - __main__ - INFO - random_forest_tfidf - Top-3: 0.9873
+2025-08-21 18:09:15,126 - __main__ - INFO - random_forest_tfidf - Top-5: 1.0000
+2025-08-21 18:09:15,127 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:09:15,203 - __main__ - INFO - naive_bayes_count - Accuracy: 0.8956
+2025-08-21 18:09:15,204 - __main__ - INFO - naive_bayes_count - CV: 0.7346 ± 0.0269
+2025-08-21 18:09:15,204 - __main__ - INFO - naive_bayes_count - Top-3: 0.9177
+2025-08-21 18:09:15,204 - __main__ - INFO - naive_bayes_count - Top-5: 0.9304
+2025-08-21 18:09:15,204 - __main__ - INFO - Best model: random_forest_tfidf (Accuracy: 0.9367)
+2025-08-21 18:09:15,204 - __main__ - INFO - Detailed evaluation of best model
+2025-08-21 18:09:15,251 - __main__ - INFO - Classification Report:
+2025-08-21 18:09:15,251 - __main__ - INFO - Accuracy: 0.9367
+2025-08-21 18:09:15,251 - __main__ - INFO - Macro Avg - Precision: 0.9347
+2025-08-21 18:09:15,251 - __main__ - INFO - Macro Avg - Recall: 0.9506
+2025-08-21 18:09:15,251 - __main__ - INFO - Macro Avg - F1: 0.9390
+2025-08-21 18:09:15,251 - __main__ - INFO - Performance for language: id
+2025-08-21 18:09:15,267 - __main__ - INFO -   id (Indonesia): 0.9367 (316 samples)
+2025-08-21 18:09:15,267 - __main__ - INFO - Sample predictions (first 10):
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Sandakan Airport' → True: SDK, Pred: SDK
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.96)), ('KAZ', np.float64(0.01)), ('LWE', np.float64(0.01))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Tanjung Selor-Borneo Island' → True: TJS, Pred: TJS
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('TJS', np.float64(0.91)), ('BEJ', np.float64(0.02)), ('BKS', np.float64(0.016))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Bokondini Airport' → True: BUI, Pred: BUI
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('BUI', np.float64(0.98)), ('RJM', np.float64(0.01)), ('RTU', np.float64(0.01))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✗ 'Dortheys Hiyo Eluay International Airport' → True: DJJ, Pred: BDO
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('BDO', np.float64(0.346)), ('DJJ', np.float64(0.334)), ('SUB', np.float64(0.279))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Bilogai-Sugapa Airport' → True: UGU, Pred: UGU
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('UGU', np.float64(0.88)), ('BKS', np.float64(0.035)), ('TRK', np.float64(0.025))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Kimaam' → True: KMM, Pred: KMM
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('KMM', np.float64(0.94)), ('TRK', np.float64(0.035)), ('BKS', np.float64(0.025))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Palu' → True: PLW, Pred: PLW
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('PLW', np.float64(0.94)), ('TRK', np.float64(0.034)), ('BKS', np.float64(0.016))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Buli Airport' → True: PGQ, Pred: PGQ
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('PGQ', np.float64(0.91)), ('BKS', np.float64(0.035)), ('ENG', np.float64(0.01))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Mulia-Papua Island' → True: LII, Pred: LII
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('LII', np.float64(0.69)), ('RDE', np.float64(0.08)), ('RKI', np.float64(0.03))]
+2025-08-21 18:09:15,292 - __main__ - INFO -   ✓ 'Lhok Sukon-Sumatra Island' → True: LSX, Pred: LSX
+2025-08-21 18:09:15,292 - __main__ - INFO -     Top-3: [('LSX', np.float64(0.88)), ('LSW', np.float64(0.03)), ('BKS', np.float64(0.022))]
+2025-08-21 18:09:15,401 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_180910.pkl
+2025-08-21 18:09:15,401 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_180910_metadata.json
+2025-08-21 18:09:15,505 - __main__ - INFO - Best model also saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model.pkl
+2025-08-21 18:09:15,505 - __main__ - INFO - Training pipeline completed successfully!
+2025-08-21 18:09:15,505 - __main__ - INFO - Cleaned up temporary file: /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:09:33,069 - __main__ - INFO - Found 1 CSV files for language 'ja':
+2025-08-21 18:09:33,069 - __main__ - INFO -   - ja-ID.csv
+2025-08-21 18:09:33,069 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:09:33,069 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/ja-ID.csv
+2025-08-21 18:09:33,070 - __main__ - INFO - Loaded 239 samples
+2025-08-21 18:09:33,070 - __main__ - INFO - Language: ja
+2025-08-21 18:09:33,070 - __main__ - INFO - Unique IATA codes: 239
+2025-08-21 18:09:33,070 - __main__ - INFO - Generated 478 training samples from 2 text columns
+2025-08-21 18:09:33,071 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:09:33,071 - __main__ - INFO -   AAP: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   ONI: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   OTI: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PCB: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PDG: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PDO: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PGK: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PGQ: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO -   PKN: 2 samples
+2025-08-21 18:09:33,071 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:09:33,071 - __main__ - WARNING - Disabling stratification: 239 classes with 478 samples
+2025-08-21 18:09:33,072 - __main__ - INFO - Training samples: 382
+2025-08-21 18:09:33,072 - __main__ - INFO - Testing samples: 96
+2025-08-21 18:10:01,898 - __main__ - INFO - Found 1 CSV files for language 'ja':
+2025-08-21 18:10:01,898 - __main__ - INFO -   - ja-ID.csv
+2025-08-21 18:10:01,898 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:10:01,898 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/ja-ID.csv
+2025-08-21 18:10:01,899 - __main__ - INFO - Loaded 239 samples
+2025-08-21 18:10:01,899 - __main__ - INFO - Language: ja
+2025-08-21 18:10:01,899 - __main__ - INFO - Unique IATA codes: 239
+2025-08-21 18:10:01,899 - __main__ - INFO - Generated 478 training samples from 2 text columns
+2025-08-21 18:10:01,899 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:10:01,900 - __main__ - INFO -   AAP: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   ONI: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   OTI: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PCB: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PDG: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PDO: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PGK: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PGQ: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO -   PKN: 2 samples
+2025-08-21 18:10:01,900 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:10:01,900 - __main__ - WARNING - Disabling stratification: 239 classes with 478 samples
+2025-08-21 18:10:01,900 - __main__ - INFO - Training samples: 382
+2025-08-21 18:10:01,900 - __main__ - INFO - Testing samples: 96
+2025-08-21 18:10:01,901 - __main__ - WARNING - Classes only in test set: {'SBG', 'KBX', 'KBU', 'KRC', 'NAF', 'PCB', 'RTU', 'RGT', 'MOH', 'SQN', 'ARD', 'KEI'}
+2025-08-21 18:10:01,901 - __main__ - INFO - Number of classes: 239
+2025-08-21 18:10:01,901 - __main__ - INFO - Classes in train: 227
+2025-08-21 18:10:01,901 - __main__ - INFO - Classes in test: 84
+2025-08-21 18:10:01,901 - __main__ - INFO - Creating model configurations
+2025-08-21 18:10:01,901 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:10:01,901 - __main__ - INFO - Training models...
+2025-08-21 18:10:01,901 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:10:01,916 - __main__ - ERROR - Error training naive_bayes_tfidf: n_splits=5 cannot be greater than the number of members in each class.
+2025-08-21 18:10:01,916 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:10:02,099 - __main__ - ERROR - Error training logistic_regression_tfidf: n_splits=5 cannot be greater than the number of members in each class.
+2025-08-21 18:10:02,099 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:10:02,191 - __main__ - ERROR - Error training random_forest_tfidf: n_splits=5 cannot be greater than the number of members in each class.
+2025-08-21 18:10:02,192 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:10:02,199 - __main__ - ERROR - Error training naive_bayes_count: n_splits=5 cannot be greater than the number of members in each class.
+2025-08-21 18:10:02,199 - __main__ - ERROR - No models were successfully trained!
+2025-08-21 18:10:02,199 - __main__ - ERROR - Model training failed - insufficient data or other issues
+2025-08-21 18:10:37,395 - __main__ - INFO - Found 1 CSV files for language 'ja':
+2025-08-21 18:10:37,395 - __main__ - INFO -   - ja-ID.csv
+2025-08-21 18:10:37,395 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:10:37,395 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/ja-ID.csv
+2025-08-21 18:10:37,396 - __main__ - INFO - Loaded 239 samples
+2025-08-21 18:10:37,396 - __main__ - INFO - Language: ja
+2025-08-21 18:10:37,396 - __main__ - INFO - Unique IATA codes: 239
+2025-08-21 18:10:37,397 - __main__ - INFO - Generated 478 training samples from 2 text columns
+2025-08-21 18:10:37,397 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:10:37,397 - __main__ - INFO -   AAP: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   ONI: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   OTI: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PCB: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PDG: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PDO: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PGK: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PGQ: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO -   PKN: 2 samples
+2025-08-21 18:10:37,397 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:10:37,397 - __main__ - WARNING - Disabling stratification: 239 classes with 478 samples
+2025-08-21 18:10:37,398 - __main__ - INFO - Training samples: 382
+2025-08-21 18:10:37,398 - __main__ - INFO - Testing samples: 96
+2025-08-21 18:10:37,398 - __main__ - WARNING - Classes only in test set: {'SQN', 'KRC', 'RTU', 'KBX', 'KBU', 'SBG', 'PCB', 'RGT', 'ARD', 'NAF', 'KEI', 'MOH'}
+2025-08-21 18:10:37,398 - __main__ - INFO - Number of classes: 239
+2025-08-21 18:10:37,398 - __main__ - INFO - Classes in train: 227
+2025-08-21 18:10:37,398 - __main__ - INFO - Classes in test: 84
+2025-08-21 18:10:37,398 - __main__ - INFO - Creating model configurations
+2025-08-21 18:10:37,398 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:10:37,399 - __main__ - INFO - Training models...
+2025-08-21 18:10:37,399 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:10:38,355 - __main__ - ERROR - Error training naive_bayes_tfidf: Number of given labels (239) not equal to the number of classes in 'y_score' (227).
+2025-08-21 18:10:38,356 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:10:39,447 - __main__ - ERROR - Error training logistic_regression_tfidf: Number of given labels (239) not equal to the number of classes in 'y_score' (227).
+2025-08-21 18:10:39,448 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:10:40,455 - __main__ - ERROR - Error training random_forest_tfidf: Number of given labels (239) not equal to the number of classes in 'y_score' (227).
+2025-08-21 18:10:40,455 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:10:40,480 - __main__ - ERROR - Error training naive_bayes_count: Number of given labels (239) not equal to the number of classes in 'y_score' (227).
+2025-08-21 18:10:40,480 - __main__ - ERROR - No models were successfully trained!
+2025-08-21 18:10:40,480 - __main__ - ERROR - Model training failed - insufficient data or other issues
+2025-08-21 18:11:10,671 - __main__ - INFO - Found 1 CSV files for language 'ja':
+2025-08-21 18:11:10,672 - __main__ - INFO -   - ja-ID.csv
+2025-08-21 18:11:10,672 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:11:10,672 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/ja-ID.csv
+2025-08-21 18:11:10,673 - __main__ - INFO - Loaded 239 samples
+2025-08-21 18:11:10,673 - __main__ - INFO - Language: ja
+2025-08-21 18:11:10,673 - __main__ - INFO - Unique IATA codes: 239
+2025-08-21 18:11:10,673 - __main__ - INFO - Generated 478 training samples from 2 text columns
+2025-08-21 18:11:10,673 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:11:10,674 - __main__ - INFO -   AAP: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   ONI: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   OTI: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PCB: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PDG: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PDO: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PGK: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PGQ: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO -   PKN: 2 samples
+2025-08-21 18:11:10,674 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:11:10,674 - __main__ - WARNING - Disabling stratification: 239 classes with 478 samples
+2025-08-21 18:11:10,674 - __main__ - INFO - Training samples: 382
+2025-08-21 18:11:10,674 - __main__ - INFO - Testing samples: 96
+2025-08-21 18:11:10,675 - __main__ - WARNING - Classes only in test set: {'KBU', 'ARD', 'KRC', 'RGT', 'RTU', 'KBX', 'PCB', 'SQN', 'KEI', 'NAF', 'MOH', 'SBG'}
+2025-08-21 18:11:10,675 - __main__ - INFO - Number of classes: 239
+2025-08-21 18:11:10,675 - __main__ - INFO - Classes in train: 227
+2025-08-21 18:11:10,675 - __main__ - INFO - Classes in test: 84
+2025-08-21 18:11:10,675 - __main__ - INFO - Creating model configurations
+2025-08-21 18:11:10,675 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:11:10,675 - __main__ - INFO - Training models...
+2025-08-21 18:11:10,675 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:11:11,674 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:11:11,674 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.0000
+2025-08-21 18:11:11,674 - __main__ - INFO - naive_bayes_tfidf - CV: 0.0000 ± 0.0000
+2025-08-21 18:11:11,674 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.0000
+2025-08-21 18:11:11,674 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.0000
+2025-08-21 18:11:11,674 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:11:12,791 - __main__ - WARNING - Top-k accuracy calculation failed for logistic_regression_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:11:12,791 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.0000
+2025-08-21 18:11:12,791 - __main__ - INFO - logistic_regression_tfidf - CV: 0.0052 ± 0.0000
+2025-08-21 18:11:12,791 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.0000
+2025-08-21 18:11:12,791 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.0000
+2025-08-21 18:11:12,791 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:11:13,817 - __main__ - WARNING - Top-k accuracy calculation failed for random_forest_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:11:13,817 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.0000
+2025-08-21 18:11:13,817 - __main__ - INFO - random_forest_tfidf - CV: 0.0000 ± 0.0000
+2025-08-21 18:11:13,817 - __main__ - INFO - random_forest_tfidf - Top-3: 0.0000
+2025-08-21 18:11:13,817 - __main__ - INFO - random_forest_tfidf - Top-5: 0.0000
+2025-08-21 18:11:13,817 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:11:13,842 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_count: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:11:13,843 - __main__ - INFO - naive_bayes_count - Accuracy: 0.0000
+2025-08-21 18:11:13,843 - __main__ - INFO - naive_bayes_count - CV: 0.0000 ± 0.0000
+2025-08-21 18:11:13,843 - __main__ - INFO - naive_bayes_count - Top-3: 0.0000
+2025-08-21 18:11:13,843 - __main__ - INFO - naive_bayes_count - Top-5: 0.0000
+2025-08-21 18:11:13,843 - __main__ - ERROR - No models were successfully trained!
+2025-08-21 18:11:13,843 - __main__ - ERROR - Model training failed - insufficient data or other issues
+2025-08-21 18:11:42,564 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:11:42,564 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/multilingual_airport_iata.csv
+2025-08-21 18:11:42,564 - __main__ - ERROR - Error loading data: [Errno 2] No such file or directory: '/Users/macbookprom1/Workspace/search/multilingual_airport_iata.csv'
+2025-08-21 18:12:04,626 - __main__ - INFO - Found 4 CSV files for language 'id':
+2025-08-21 18:12:04,626 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:12:04,626 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:12:04,626 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:12:04,626 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:12:04,627 - __main__ - INFO -   - id-ID-Multi.csv: 1 entries
+2025-08-21 18:12:04,627 - __main__ - INFO -   - id-ID.csv: 239 entries
+2025-08-21 18:12:04,628 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:12:04,628 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:12:04,635 - __main__ - INFO - Combined 4 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:12:04,635 - __main__ - INFO - Total entries: 263 (263 from individual files)
+2025-08-21 18:12:04,635 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:12:04,635 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:12:04,636 - __main__ - INFO - Loaded 263 samples
+2025-08-21 18:12:04,636 - __main__ - INFO - Language: id
+2025-08-21 18:12:04,636 - __main__ - INFO - Unique IATA codes: 263
+2025-08-21 18:12:04,636 - __main__ - INFO - Generated 526 training samples from 2 text columns
+2025-08-21 18:12:04,636 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:12:04,636 - __main__ - INFO -   JKTA: 2 samples
+2025-08-21 18:12:04,636 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:12:04,636 - __main__ - INFO -   PPR: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   PSJ: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   PSU: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   PWL: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   PXA: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   RAQ: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   RDE: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO -   RGT: 2 samples
+2025-08-21 18:12:04,637 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:12:04,637 - __main__ - WARNING - Disabling stratification: 263 classes with 526 samples
+2025-08-21 18:12:04,637 - __main__ - INFO - Training samples: 420
+2025-08-21 18:12:04,637 - __main__ - INFO - Testing samples: 106
+2025-08-21 18:12:04,638 - __main__ - WARNING - Classes only in test set: {'BEJ', 'RSK', 'UPG', 'TXE', 'JBB', 'ILA', 'KNG', 'MOH', 'EWE'}
+2025-08-21 18:12:04,638 - __main__ - INFO - Number of classes: 263
+2025-08-21 18:12:04,638 - __main__ - INFO - Classes in train: 254
+2025-08-21 18:12:04,638 - __main__ - INFO - Classes in test: 97
+2025-08-21 18:12:04,638 - __main__ - INFO - Creating model configurations
+2025-08-21 18:12:04,638 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:12:04,638 - __main__ - INFO - Training models...
+2025-08-21 18:12:04,638 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:12:05,651 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_tfidf: Number of classes in 'y_true' (97) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:05,651 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.0000
+2025-08-21 18:12:05,652 - __main__ - INFO - naive_bayes_tfidf - CV: 0.0071 ± 0.0024
+2025-08-21 18:12:05,652 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.0000
+2025-08-21 18:12:05,652 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.0000
+2025-08-21 18:12:05,652 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:12:06,795 - __main__ - WARNING - Top-k accuracy calculation failed for logistic_regression_tfidf: Number of classes in 'y_true' (97) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:06,795 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.0000
+2025-08-21 18:12:06,795 - __main__ - INFO - logistic_regression_tfidf - CV: 0.0071 ± 0.0024
+2025-08-21 18:12:06,795 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.0000
+2025-08-21 18:12:06,795 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.0000
+2025-08-21 18:12:06,795 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:12:07,131 - __main__ - WARNING - Top-k accuracy calculation failed for random_forest_tfidf: Number of classes in 'y_true' (97) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:07,131 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.0094
+2025-08-21 18:12:07,131 - __main__ - INFO - random_forest_tfidf - CV: 0.0071 ± 0.0024
+2025-08-21 18:12:07,131 - __main__ - INFO - random_forest_tfidf - Top-3: 0.0094
+2025-08-21 18:12:07,131 - __main__ - INFO - random_forest_tfidf - Top-5: 0.0094
+2025-08-21 18:12:07,131 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:12:07,837 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_count: Number of classes in 'y_true' (97) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:07,837 - __main__ - INFO - naive_bayes_count - Accuracy: 0.0000
+2025-08-21 18:12:07,837 - __main__ - INFO - naive_bayes_count - CV: 0.0024 ± 0.0024
+2025-08-21 18:12:07,837 - __main__ - INFO - naive_bayes_count - Top-3: 0.0000
+2025-08-21 18:12:07,837 - __main__ - INFO - naive_bayes_count - Top-5: 0.0000
+2025-08-21 18:12:07,837 - __main__ - INFO - Best model: random_forest_tfidf (Accuracy: 0.0094)
+2025-08-21 18:12:07,837 - __main__ - INFO - Detailed evaluation of best model
+2025-08-21 18:12:07,867 - __main__ - INFO - Classification Report:
+2025-08-21 18:12:07,867 - __main__ - INFO - Accuracy: 0.0094
+2025-08-21 18:12:07,868 - __main__ - INFO - Macro Avg - Precision: 0.0088
+2025-08-21 18:12:07,868 - __main__ - INFO - Macro Avg - Recall: 0.0088
+2025-08-21 18:12:07,868 - __main__ - INFO - Macro Avg - F1: 0.0088
+2025-08-21 18:12:07,868 - __main__ - INFO - Performance for language: id
+2025-08-21 18:12:07,882 - __main__ - INFO -   id (Indonesia): 0.0094 (106 samples)
+2025-08-21 18:12:07,882 - __main__ - INFO - Sample predictions (first 10):
+2025-08-21 18:12:07,907 - __main__ - INFO -   ✗ 'Dabra Airport' → True: DRH, Pred: LLJ
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LHI', np.float64(0.013)), ('TAX', np.float64(0.013)), ('NTX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Masalembo Airport' → True: MSI, Pred: LLJ
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LHI', np.float64(0.013)), ('TAX', np.float64(0.013)), ('NTX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Amahai' → True: AHI, Pred: LNU
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.021)), ('BKS', np.float64(0.013)), ('IAX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Senggeh' → True: SEH, Pred: LNU
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.021)), ('BKS', np.float64(0.013)), ('IAX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Karubaga' → True: KBF, Pred: LNU
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.021)), ('BKS', np.float64(0.013)), ('IAX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Soekarno-Hatta International Airport' → True: CGK, Pred: AMQ
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('AMQ', np.float64(0.091)), ('DJB', np.float64(0.08)), ('MDC', np.float64(0.08))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Limbang Airport' → True: LMN, Pred: LLJ
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LHI', np.float64(0.013)), ('TAX', np.float64(0.013)), ('NTX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Rembele Airport' → True: TXE, Pred: LLJ
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LHI', np.float64(0.013)), ('TAX', np.float64(0.013)), ('NTX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Langgur' → True: LUV, Pred: LNU
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.021)), ('BKS', np.float64(0.013)), ('IAX', np.float64(0.012))]
+2025-08-21 18:12:07,908 - __main__ - INFO -   ✗ 'Masamba' → True: MXB, Pred: LNU
+2025-08-21 18:12:07,908 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.021)), ('BKS', np.float64(0.013)), ('IAX', np.float64(0.012))]
+2025-08-21 18:12:07,941 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_181204.pkl
+2025-08-21 18:12:07,941 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_181204_metadata.json
+2025-08-21 18:12:07,977 - __main__ - INFO - Best model also saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model.pkl
+2025-08-21 18:12:07,977 - __main__ - INFO - Training pipeline completed successfully!
+2025-08-21 18:12:07,978 - __main__ - INFO - Cleaned up temporary file: /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:12:11,606 - __main__ - INFO - Found 1 CSV files for language 'ja':
+2025-08-21 18:12:11,606 - __main__ - INFO -   - ja-ID.csv
+2025-08-21 18:12:11,606 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:12:11,606 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/ja-ID.csv
+2025-08-21 18:12:11,608 - __main__ - INFO - Loaded 239 samples
+2025-08-21 18:12:11,608 - __main__ - INFO - Language: ja
+2025-08-21 18:12:11,608 - __main__ - INFO - Unique IATA codes: 239
+2025-08-21 18:12:11,608 - __main__ - INFO - Generated 478 training samples from 2 text columns
+2025-08-21 18:12:11,608 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:12:11,608 - __main__ - INFO -   AAP: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   ONI: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   OTI: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PCB: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PDG: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PDO: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PGK: 2 samples
+2025-08-21 18:12:11,608 - __main__ - INFO -   PGQ: 2 samples
+2025-08-21 18:12:11,609 - __main__ - INFO -   PKN: 2 samples
+2025-08-21 18:12:11,609 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:12:11,609 - __main__ - WARNING - Disabling stratification: 239 classes with 478 samples
+2025-08-21 18:12:11,609 - __main__ - INFO - Training samples: 382
+2025-08-21 18:12:11,609 - __main__ - INFO - Testing samples: 96
+2025-08-21 18:12:11,610 - __main__ - WARNING - Classes only in test set: {'SBG', 'SQN', 'PCB', 'KBX', 'NAF', 'RTU', 'KRC', 'KBU', 'ARD', 'RGT', 'KEI', 'MOH'}
+2025-08-21 18:12:11,610 - __main__ - INFO - Number of classes: 239
+2025-08-21 18:12:11,610 - __main__ - INFO - Classes in train: 227
+2025-08-21 18:12:11,610 - __main__ - INFO - Classes in test: 84
+2025-08-21 18:12:11,610 - __main__ - INFO - Creating model configurations
+2025-08-21 18:12:11,610 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:12:11,610 - __main__ - INFO - Training models...
+2025-08-21 18:12:11,610 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:12:12,536 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:12,536 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.0000
+2025-08-21 18:12:12,536 - __main__ - INFO - naive_bayes_tfidf - CV: 0.0000 ± 0.0000
+2025-08-21 18:12:12,536 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.0000
+2025-08-21 18:12:12,536 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.0000
+2025-08-21 18:12:12,536 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:12:13,608 - __main__ - WARNING - Top-k accuracy calculation failed for logistic_regression_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:13,608 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.0000
+2025-08-21 18:12:13,608 - __main__ - INFO - logistic_regression_tfidf - CV: 0.0052 ± 0.0000
+2025-08-21 18:12:13,608 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.0000
+2025-08-21 18:12:13,608 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.0000
+2025-08-21 18:12:13,608 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:12:14,616 - __main__ - WARNING - Top-k accuracy calculation failed for random_forest_tfidf: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:14,616 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.0000
+2025-08-21 18:12:14,616 - __main__ - INFO - random_forest_tfidf - CV: 0.0000 ± 0.0000
+2025-08-21 18:12:14,617 - __main__ - INFO - random_forest_tfidf - Top-3: 0.0000
+2025-08-21 18:12:14,617 - __main__ - INFO - random_forest_tfidf - Top-5: 0.0000
+2025-08-21 18:12:14,617 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:12:15,319 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_count: Number of classes in 'y_true' (84) not equal to the number of classes in 'y_score' (227).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:12:15,319 - __main__ - INFO - naive_bayes_count - Accuracy: 0.0000
+2025-08-21 18:12:15,319 - __main__ - INFO - naive_bayes_count - CV: 0.0000 ± 0.0000
+2025-08-21 18:12:15,319 - __main__ - INFO - naive_bayes_count - Top-3: 0.0000
+2025-08-21 18:12:15,319 - __main__ - INFO - naive_bayes_count - Top-5: 0.0000
+2025-08-21 18:12:15,319 - __main__ - ERROR - No models were successfully trained!
+2025-08-21 18:12:15,319 - __main__ - ERROR - Model training failed - insufficient data or other issues
+2025-08-21 18:15:49,386 - __main__ - INFO - Found 4 CSV files for language 'id':
+2025-08-21 18:15:49,387 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:15:49,387 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:15:49,387 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:15:49,387 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:15:49,390 - __main__ - INFO -   - id-ID-Multi.csv: 8 entries
+2025-08-21 18:15:49,390 - __main__ - INFO -   - id-ID.csv: 239 entries
+2025-08-21 18:15:49,391 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:15:49,391 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:15:49,399 - __main__ - INFO - Combined 4 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:15:49,399 - __main__ - INFO - Total entries: 270 (270 from individual files)
+2025-08-21 18:15:49,399 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:15:49,399 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:15:49,400 - __main__ - INFO - Loaded 270 samples
+2025-08-21 18:15:49,400 - __main__ - INFO - Language: id
+2025-08-21 18:15:49,401 - __main__ - INFO - Unique IATA codes: 263
+2025-08-21 18:15:49,402 - __main__ - INFO - Generated 540 training samples from 2 text columns
+2025-08-21 18:15:49,403 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:15:49,403 - __main__ - INFO -   JKTA: 16 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PNK: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PPR: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PSJ: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PSU: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PWL: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   PXA: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   RAQ: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   RDE: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO -   RGT: 2 samples
+2025-08-21 18:15:49,403 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:15:49,403 - __main__ - WARNING - Disabling stratification: 263 classes with 540 samples
+2025-08-21 18:15:49,405 - __main__ - INFO - Training samples: 432
+2025-08-21 18:15:49,405 - __main__ - INFO - Testing samples: 108
+2025-08-21 18:15:49,406 - __main__ - WARNING - Classes only in test set: {'MPC', 'DRH', 'GTO', 'KBU', 'ABU', 'TBM', 'NBX', 'IUL', 'KRC', 'PSU', 'CJN'}
+2025-08-21 18:15:49,406 - __main__ - INFO - Number of classes: 263
+2025-08-21 18:15:49,406 - __main__ - INFO - Classes in train: 252
+2025-08-21 18:15:49,406 - __main__ - INFO - Classes in test: 92
+2025-08-21 18:15:49,406 - __main__ - INFO - Creating model configurations
+2025-08-21 18:15:49,406 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:15:49,406 - __main__ - INFO - Training models...
+2025-08-21 18:15:49,406 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:15:50,412 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_tfidf: Number of classes in 'y_true' (92) not equal to the number of classes in 'y_score' (252).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:15:50,413 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.0556
+2025-08-21 18:15:50,413 - __main__ - INFO - naive_bayes_tfidf - CV: 0.0370 ± 0.0000
+2025-08-21 18:15:50,413 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.0556
+2025-08-21 18:15:50,413 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.0556
+2025-08-21 18:15:50,413 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:15:51,535 - __main__ - WARNING - Top-k accuracy calculation failed for logistic_regression_tfidf: Number of classes in 'y_true' (92) not equal to the number of classes in 'y_score' (252).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:15:51,535 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.0556
+2025-08-21 18:15:51,535 - __main__ - INFO - logistic_regression_tfidf - CV: 0.0231 ± 0.0000
+2025-08-21 18:15:51,535 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.0556
+2025-08-21 18:15:51,535 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.0556
+2025-08-21 18:15:51,535 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:15:52,619 - __main__ - WARNING - Top-k accuracy calculation failed for random_forest_tfidf: Number of classes in 'y_true' (92) not equal to the number of classes in 'y_score' (252).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:15:52,619 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.0556
+2025-08-21 18:15:52,619 - __main__ - INFO - random_forest_tfidf - CV: 0.0347 ± 0.0023
+2025-08-21 18:15:52,619 - __main__ - INFO - random_forest_tfidf - Top-3: 0.0556
+2025-08-21 18:15:52,619 - __main__ - INFO - random_forest_tfidf - Top-5: 0.0556
+2025-08-21 18:15:52,619 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:15:52,645 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_count: Number of classes in 'y_true' (92) not equal to the number of classes in 'y_score' (252).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:15:52,645 - __main__ - INFO - naive_bayes_count - Accuracy: 0.0556
+2025-08-21 18:15:52,645 - __main__ - INFO - naive_bayes_count - CV: 0.0301 ± 0.0023
+2025-08-21 18:15:52,645 - __main__ - INFO - naive_bayes_count - Top-3: 0.0556
+2025-08-21 18:15:52,645 - __main__ - INFO - naive_bayes_count - Top-5: 0.0556
+2025-08-21 18:15:52,645 - __main__ - INFO - Best model: naive_bayes_tfidf (Accuracy: 0.0556)
+2025-08-21 18:15:52,645 - __main__ - INFO - Detailed evaluation of best model
+2025-08-21 18:15:52,650 - __main__ - INFO - Classification Report:
+2025-08-21 18:15:52,650 - __main__ - INFO - Accuracy: 0.0556
+2025-08-21 18:15:52,650 - __main__ - INFO - Macro Avg - Precision: 0.0013
+2025-08-21 18:15:52,650 - __main__ - INFO - Macro Avg - Recall: 0.0093
+2025-08-21 18:15:52,650 - __main__ - INFO - Macro Avg - F1: 0.0023
+2025-08-21 18:15:52,650 - __main__ - INFO - Performance for language: id
+2025-08-21 18:15:52,651 - __main__ - INFO -   id (Indonesia): 0.0556 (108 samples)
+2025-08-21 18:15:52,651 - __main__ - INFO - Sample predictions (first 10):
+2025-08-21 18:15:52,651 - __main__ - INFO -   ✗ 'Tasikmalaya-Java Island' → True: TSY, Pred: CBN
+2025-08-21 18:15:52,651 - __main__ - INFO -     Top-3: [('BYQ', np.float64(0.081)), ('PWL', np.float64(0.045)), ('NPO', np.float64(0.008))]
+2025-08-21 18:15:52,651 - __main__ - INFO -   ✗ 'Kabupaten Gayo Lues' → True: GYO, Pred: JKTA
+2025-08-21 18:15:52,651 - __main__ - INFO -     Top-3: [('IUL', np.float64(0.023)), ('KLIA', np.float64(0.005)), ('LAH', np.float64(0.005))]
+2025-08-21 18:15:52,651 - __main__ - INFO -   ✗ 'Penang International Airport' → True: PEN, Pred: BDJ
+2025-08-21 18:15:52,651 - __main__ - INFO -     Top-3: [('DHX', np.float64(0.03)), ('DJJ', np.float64(0.03)), ('LYK', np.float64(0.03))]
+2025-08-21 18:15:52,651 - __main__ - INFO -   ✗ 'Stagen' → True: KBU, Pred: JKTA
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('IUL', np.float64(0.023)), ('KLIA', np.float64(0.005)), ('LAH', np.float64(0.005))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Domine Eduard Osok Airport' → True: SOQ, Pred: AKQ
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.009)), ('PDG', np.float64(0.009)), ('PDO', np.float64(0.009))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Ilaga' → True: ILA, Pred: JKTA
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('IUL', np.float64(0.023)), ('KLIA', np.float64(0.005)), ('LAH', np.float64(0.005))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Fatmawati Soekarno Airport' → True: BKS, Pred: AKQ
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.009)), ('PDG', np.float64(0.009)), ('PDO', np.float64(0.009))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Douw Aturure Airport' → True: NBX, Pred: AKQ
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.009)), ('PDG', np.float64(0.009)), ('PDO', np.float64(0.009))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Jalaluddin Airport' → True: GTO, Pred: AKQ
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.009)), ('PDG', np.float64(0.009)), ('PDO', np.float64(0.009))]
+2025-08-21 18:15:52,652 - __main__ - INFO -   ✗ 'Bolaang Mongondow Airport' → True: LKM, Pred: AKQ
+2025-08-21 18:15:52,652 - __main__ - INFO -     Top-3: [('SDK', np.float64(0.009)), ('PDG', np.float64(0.009)), ('PDO', np.float64(0.009))]
+2025-08-21 18:15:52,654 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_naive_bayes_tfidf_20250821_181549.pkl
+2025-08-21 18:15:52,654 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_naive_bayes_tfidf_20250821_181549_metadata.json
+2025-08-21 18:15:52,657 - __main__ - INFO - Best model also saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model.pkl
+2025-08-21 18:15:52,657 - __main__ - INFO - Training pipeline completed successfully!
+2025-08-21 18:15:52,657 - __main__ - INFO - Cleaned up temporary file: /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:29:07,803 - __main__ - INFO - Found 4 CSV files for language 'id':
+2025-08-21 18:29:07,803 - __main__ - INFO -   - id-ID-Multi.csv
+2025-08-21 18:29:07,803 - __main__ - INFO -   - id-MY-Multi.csv
+2025-08-21 18:29:07,804 - __main__ - INFO -   - id-MY.csv
+2025-08-21 18:29:07,804 - __main__ - INFO -   - id-ID.csv
+2025-08-21 18:29:07,807 - __main__ - INFO -   - id-ID-Multi.csv: 8 entries
+2025-08-21 18:29:07,808 - __main__ - INFO -   - id-ID.csv: 248 entries
+2025-08-21 18:29:07,808 - __main__ - INFO -   - id-MY-Multi.csv: 1 entries
+2025-08-21 18:29:07,809 - __main__ - INFO -   - id-MY.csv: 22 entries
+2025-08-21 18:29:07,816 - __main__ - INFO - Combined 4 files into /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:29:07,816 - __main__ - INFO - Total entries: 279 (279 from individual files)
+2025-08-21 18:29:07,816 - __main__ - INFO - Starting complete training pipeline
+2025-08-21 18:29:07,816 - __main__ - INFO - Loading data from /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv
+2025-08-21 18:29:07,816 - __main__ - INFO - Loaded 279 samples
+2025-08-21 18:29:07,816 - __main__ - INFO - Language: id
+2025-08-21 18:29:07,818 - __main__ - INFO - Unique IATA codes: 263
+2025-08-21 18:29:07,818 - __main__ - INFO - Generated 558 training samples from 2 text columns
+2025-08-21 18:29:07,819 - __main__ - INFO - Top 10 most common IATA codes:
+2025-08-21 18:29:07,819 - __main__ - INFO -   DPS: 20 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   JKTA: 16 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   RTO: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   PPR: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   PSJ: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   PSU: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   PWL: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   PXA: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   RAQ: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO -   RDE: 2 samples
+2025-08-21 18:29:07,819 - __main__ - INFO - Preparing train/test split
+2025-08-21 18:29:07,819 - __main__ - WARNING - Disabling stratification: 263 classes with 558 samples
+2025-08-21 18:29:07,820 - __main__ - INFO - Training samples: 446
+2025-08-21 18:29:07,820 - __main__ - INFO - Testing samples: 112
+2025-08-21 18:29:07,821 - __main__ - WARNING - Classes only in test set: {'WNI', 'AOR', 'KRC', 'LDU', 'PNK', 'AEG', 'TMC', 'PGK', 'LMU'}
+2025-08-21 18:29:07,821 - __main__ - INFO - Number of classes: 263
+2025-08-21 18:29:07,821 - __main__ - INFO - Classes in train: 254
+2025-08-21 18:29:07,821 - __main__ - INFO - Classes in test: 96
+2025-08-21 18:29:07,821 - __main__ - INFO - Creating model configurations
+2025-08-21 18:29:07,821 - __main__ - INFO - Created 4 model configurations
+2025-08-21 18:29:07,821 - __main__ - INFO - Training models...
+2025-08-21 18:29:07,821 - __main__ - INFO - Training naive_bayes_tfidf...
+2025-08-21 18:29:08,838 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_tfidf: Number of classes in 'y_true' (96) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:29:08,838 - __main__ - INFO - naive_bayes_tfidf - Accuracy: 0.0804
+2025-08-21 18:29:08,838 - __main__ - INFO - naive_bayes_tfidf - CV: 0.0695 ± 0.0067
+2025-08-21 18:29:08,838 - __main__ - INFO - naive_bayes_tfidf - Top-3: 0.0804
+2025-08-21 18:29:08,838 - __main__ - INFO - naive_bayes_tfidf - Top-5: 0.0804
+2025-08-21 18:29:08,838 - __main__ - INFO - Training logistic_regression_tfidf...
+2025-08-21 18:29:10,019 - __main__ - WARNING - Top-k accuracy calculation failed for logistic_regression_tfidf: Number of classes in 'y_true' (96) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:29:10,019 - __main__ - INFO - logistic_regression_tfidf - Accuracy: 0.0804
+2025-08-21 18:29:10,019 - __main__ - INFO - logistic_regression_tfidf - CV: 0.0605 ± 0.0022
+2025-08-21 18:29:10,019 - __main__ - INFO - logistic_regression_tfidf - Top-3: 0.0804
+2025-08-21 18:29:10,020 - __main__ - INFO - logistic_regression_tfidf - Top-5: 0.0804
+2025-08-21 18:29:10,020 - __main__ - INFO - Training random_forest_tfidf...
+2025-08-21 18:29:10,363 - __main__ - WARNING - Top-k accuracy calculation failed for random_forest_tfidf: Number of classes in 'y_true' (96) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:29:10,363 - __main__ - INFO - random_forest_tfidf - Accuracy: 0.0893
+2025-08-21 18:29:10,363 - __main__ - INFO - random_forest_tfidf - CV: 0.0628 ± 0.0000
+2025-08-21 18:29:10,363 - __main__ - INFO - random_forest_tfidf - Top-3: 0.0893
+2025-08-21 18:29:10,363 - __main__ - INFO - random_forest_tfidf - Top-5: 0.0893
+2025-08-21 18:29:10,363 - __main__ - INFO - Training naive_bayes_count...
+2025-08-21 18:29:11,063 - __main__ - WARNING - Top-k accuracy calculation failed for naive_bayes_count: Number of classes in 'y_true' (96) not equal to the number of classes in 'y_score' (254).You can provide a list of all known classes by assigning it to the `labels` parameter.
+2025-08-21 18:29:11,063 - __main__ - INFO - naive_bayes_count - Accuracy: 0.0714
+2025-08-21 18:29:11,063 - __main__ - INFO - naive_bayes_count - CV: 0.0650 ± 0.0067
+2025-08-21 18:29:11,063 - __main__ - INFO - naive_bayes_count - Top-3: 0.0714
+2025-08-21 18:29:11,063 - __main__ - INFO - naive_bayes_count - Top-5: 0.0714
+2025-08-21 18:29:11,063 - __main__ - INFO - Best model: random_forest_tfidf (Accuracy: 0.0893)
+2025-08-21 18:29:11,063 - __main__ - INFO - Detailed evaluation of best model
+2025-08-21 18:29:11,096 - __main__ - INFO - Classification Report:
+2025-08-21 18:29:11,097 - __main__ - INFO - Accuracy: 0.0893
+2025-08-21 18:29:11,097 - __main__ - INFO - Macro Avg - Precision: 0.0265
+2025-08-21 18:29:11,097 - __main__ - INFO - Macro Avg - Recall: 0.0265
+2025-08-21 18:29:11,097 - __main__ - INFO - Macro Avg - F1: 0.0265
+2025-08-21 18:29:11,097 - __main__ - INFO - Performance for language: id
+2025-08-21 18:29:11,110 - __main__ - INFO -   id (Indonesia): 0.0893 (112 samples)
+2025-08-21 18:29:11,110 - __main__ - INFO - Sample predictions (first 10):
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Oksibil' → True: OKL, Pred: LNU
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.019)), ('KOE', np.float64(0.014)), ('LUV', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Supadio Airport' → True: PNK, Pred: CJN
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('CBN', np.float64(0.013)), ('HMS', np.float64(0.013)), ('IPH', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Dabra' → True: DRH, Pred: LNU
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.019)), ('KOE', np.float64(0.014)), ('LUV', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Tigi' → True: WET, Pred: LNU
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.019)), ('KOE', np.float64(0.014)), ('LUV', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Galela-Celebes Island' → True: GLX, Pred: PSJ
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('PKU', np.float64(0.57)), ('TSX', np.float64(0.1)), ('RDE', np.float64(0.036))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Kualanamu International Airport' → True: KNO, Pred: BTH
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('BPN', np.float64(0.097)), ('AYW', np.float64(0.093)), ('CXP', np.float64(0.089))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Rahadi Osman Airport' → True: KTG, Pred: CJN
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('CBN', np.float64(0.013)), ('HMS', np.float64(0.013)), ('IPH', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Mandailing' → True: JHN, Pred: LNU
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.019)), ('KOE', np.float64(0.014)), ('LUV', np.float64(0.013))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Tanjung Santan Airport' → True: TSX, Pred: TJS
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('TBX', np.float64(0.463)), ('NPO', np.float64(0.427)), ('TBM', np.float64(0.03))]
+2025-08-21 18:29:11,139 - __main__ - INFO -   ✗ 'Masamba' → True: MXB, Pred: LNU
+2025-08-21 18:29:11,139 - __main__ - INFO -     Top-3: [('LLJ', np.float64(0.019)), ('KOE', np.float64(0.014)), ('LUV', np.float64(0.013))]
+2025-08-21 18:29:11,177 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_182907.pkl
+2025-08-21 18:29:11,177 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model_random_forest_tfidf_20250821_182907_metadata.json
+2025-08-21 18:29:11,205 - __main__ - INFO - Best model also saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id_iata_model.pkl
+2025-08-21 18:29:11,205 - __main__ - INFO - Training pipeline completed successfully!
+2025-08-21 18:29:11,205 - __main__ - INFO - Cleaned up temporary file: /Users/macbookprom1/Workspace/search/iata_multilingual/data/airports/id-combined-temp.csv

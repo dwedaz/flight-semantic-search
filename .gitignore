@@ -1,0 +1,14 @@
+*.pkl
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.ckpt
+
+# Large data files
+*.csv.gz
+*.json.gz
+*.zip
+*.tar.gz

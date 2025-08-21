@@ -42,7 +42,8 @@ Examples:
   python iata.py --language=id 'Bandara Soekarno-Hatta'
   python iata.py --language=id --gpu 'Jakarta'
   python iata.py --language=id --cpu 'Jakarta'
-  python iata.py --language=id --benchmark 'Jakarta'
+  python iata.py --benchmark --language=id
+  python iata.py --benchmark Jakarta
   python iata.py --top-k=5 'Jakarta airport'
         """
     )
@@ -73,7 +74,7 @@ Examples:
     parser.add_argument('--top-k', type=int, default=1,
                        help='Number of top predictions to return (default: 1)')
     parser.add_argument('--benchmark', action='store_true',
-                       help='Include performance metrics in output')
+                       help='Run comprehensive benchmark tests')
     parser.add_argument('--model-info', action='store_true',
                        help='Show model information and exit')
     parser.add_argument('--check-gpu', action='store_true',
@@ -93,6 +94,148 @@ def handle_model_info(predictor):
     }
     
     print(json.dumps(output, indent=2))
+
+
+def get_benchmark_test_cases():
+    """Get predefined test cases for benchmarking."""
+    return {
+        'id': [
+            # Indonesian test cases
+            {'text': 'Jakarta', 'expected': 'JKTA', 'description': 'Jakarta city code'},
+            {'text': 'Soekarno-Hatta', 'expected': 'CGK', 'description': 'Main Jakarta airport'},
+            {'text': 'Halim Perdanakusuma', 'expected': 'HLP', 'description': 'Jakarta secondary airport'},
+            {'text': 'Bandung', 'expected': 'BDO', 'description': 'Bandung city'},
+            {'text': 'Surabaya', 'expected': 'SUB', 'description': 'Surabaya Juanda airport'},
+            {'text': 'Yogyakarta', 'expected': 'JOG', 'description': 'Yogyakarta airport'},
+            {'text': 'Medan', 'expected': 'MES', 'description': 'Medan Polonia airport'},
+            {'text': 'Denpasar', 'expected': 'DPS', 'description': 'Bali Ngurah Rai airport'},
+            {'text': 'Makassar', 'expected': 'UPG', 'description': 'Makassar Hasanuddin airport'},
+            {'text': 'Balikpapan', 'expected': 'BPN', 'description': 'Balikpapan airport'},
+        ],
+        'ja': [
+            # Japanese test cases
+            {'text': 'ジャカルタ', 'expected': 'CGK', 'description': 'Jakarta in Japanese'},
+            {'text': 'スラバヤ', 'expected': 'SUB', 'description': 'Surabaya in Japanese'},
+            {'text': 'バリ', 'expected': 'DPS', 'description': 'Bali in Japanese'},
+            {'text': 'ジョグジャカルタ', 'expected': 'JOG', 'description': 'Yogyakarta in Japanese'},
+            {'text': 'メダン', 'expected': 'MES', 'description': 'Medan in Japanese'},
+        ],
+        'multilingual': [
+            # Common international airports
+            {'text': 'Jakarta International', 'expected': 'CGK', 'description': 'Jakarta international'},
+            {'text': 'Surabaya Airport', 'expected': 'SUB', 'description': 'Surabaya airport'},
+            {'text': 'Bali Airport', 'expected': 'DPS', 'description': 'Bali airport'},
+            {'text': 'Yogya', 'expected': 'JOG', 'description': 'Yogyakarta short form'},
+        ]
+    }
+
+
+def run_benchmark(predictor, language=None):
+    """Run comprehensive benchmark tests."""
+    test_cases = get_benchmark_test_cases()
+    
+    # Determine which test cases to use
+    if language and language in test_cases:
+        cases_to_run = {language: test_cases[language]}
+    elif language:
+        cases_to_run = {'multilingual': test_cases['multilingual']}
+    else:
+        cases_to_run = test_cases
+    
+    results = {
+        'benchmark_summary': {
+            'model': predictor.model_info.get('model', 'unknown'),
+            'language': predictor.model_info.get('language'),
+            'device': predictor.actual_device,
+            'total_tests': 0,
+            'passed': 0,
+            'failed': 0,
+            'accuracy': 0.0,
+            'avg_confidence': 0.0,
+            'avg_predict_time': 0.0,
+            'total_time': 0.0
+        },
+        'test_results': [],
+        'failed_tests': [],
+        'model_info': predictor.model_info
+    }
+    
+    import time
+    benchmark_start = time.time()
+    
+    total_confidence = 0.0
+    total_predict_time = 0.0
+    
+    for test_group, cases in cases_to_run.items():
+        for case in cases:
+            results['benchmark_summary']['total_tests'] += 1
+            
+            try:
+                # Run prediction
+                prediction = predictor.predict(case['text'], top_k=3)
+                predicted_code = prediction['top_prediction']
+                confidence = prediction['confidence']
+                predict_time = prediction.get('predict_time', 0)
+                
+                # Check if prediction is correct
+                is_correct = predicted_code == case['expected']
+                
+                # Check if expected is in top-3
+                top_3_codes = [code for code, _ in prediction['top_k_predictions']]
+                in_top_3 = case['expected'] in top_3_codes
+                
+                test_result = {
+                    'text': case['text'],
+                    'expected': case['expected'],
+                    'predicted': predicted_code,
+                    'confidence': confidence,
+                    'predict_time': predict_time,
+                    'correct': is_correct,
+                    'in_top_3': in_top_3,
+                    'description': case['description'],
+                    'test_group': test_group,
+                    'top_3_predictions': prediction['top_k_predictions']
+                }
+                
+                results['test_results'].append(test_result)
+                
+                if is_correct:
+                    results['benchmark_summary']['passed'] += 1
+                else:
+                    results['benchmark_summary']['failed'] += 1
+                    results['failed_tests'].append(test_result)
+                
+                total_confidence += confidence
+                total_predict_time += predict_time
+                
+            except Exception as e:
+                test_result = {
+                    'text': case['text'],
+                    'expected': case['expected'],
+                    'predicted': None,
+                    'confidence': 0.0,
+                    'predict_time': 0.0,
+                    'correct': False,
+                    'in_top_3': False,
+                    'description': case['description'],
+                    'test_group': test_group,
+                    'error': str(e)
+                }
+                
+                results['test_results'].append(test_result)
+                results['failed_tests'].append(test_result)
+                results['benchmark_summary']['failed'] += 1
+    
+    # Calculate summary statistics
+    total_tests = results['benchmark_summary']['total_tests']
+    if total_tests > 0:
+        results['benchmark_summary']['accuracy'] = results['benchmark_summary']['passed'] / total_tests
+        results['benchmark_summary']['avg_confidence'] = total_confidence / total_tests
+        results['benchmark_summary']['avg_predict_time'] = total_predict_time / total_tests
+    
+    results['benchmark_summary']['total_time'] = time.time() - benchmark_start
+    
+    return results
 
 
 def handle_gpu_check():
@@ -208,11 +351,6 @@ def main():
         handle_gpu_check()
         return
     
-    # Check if text is provided for normal prediction
-    if not args.text:
-        parser.print_help()
-        return
-    
     try:
         # Create predictor
         predictor = create_predictor(args)
@@ -222,7 +360,18 @@ def main():
             handle_model_info(predictor)
             return
         
-        # Perform prediction
+        # Handle benchmark mode
+        if args.benchmark and not args.text:
+            benchmark_results = run_benchmark(predictor, args.language)
+            print(json.dumps(benchmark_results, indent=2, ensure_ascii=False))
+            return
+        
+        # Check if text is provided for normal prediction
+        if not args.text:
+            parser.print_help()
+            return
+        
+        # Perform normal prediction with optional metrics
         predict_and_output(predictor, args.text, args)
         
     except Exception as e:

@@ -142,7 +142,10 @@ class IATAModelTrainer:
                 return False
             
             # Basic data info
-            self.logger.info(f"Languages: {self.df['language'].nunique()}")
+            if self.language:
+                self.logger.info(f"Language: {self.language}")
+            else:
+                self.logger.info("Language: Mixed/Multilingual")
             unique_codes = self.df['iata_code'].nunique()
             self.logger.info(f"Unique IATA codes: {unique_codes}")
             
@@ -151,9 +154,27 @@ class IATAModelTrainer:
                 self.logger.error(f"Insufficient classes: only {unique_codes} unique IATA codes (minimum 2 required for ML training)")
                 return False
             
+            # Create training text by combining available text columns
+            # The CSV now has: iata_code, city, airport_name
+            text_columns = []
+            if 'city' in self.df.columns:
+                text_columns.append(self.df['city'].astype(str))
+            if 'airport_name' in self.df.columns:
+                text_columns.append(self.df['airport_name'].astype(str))
+            
+            if not text_columns:
+                self.logger.error("No text columns found (city, airport_name)")
+                return False
+            
+            # Combine text columns into training features
+            self.X = pd.concat(text_columns, ignore_index=True)
+            # Repeat IATA codes for each text column
+            self.y = pd.concat([self.df['iata_code'].astype(str)] * len(text_columns), ignore_index=True)
+            
+            self.logger.info(f"Generated {len(self.X)} training samples from {len(text_columns)} text columns")
+            
             # Prepare features and targets
-            self.X = self.df['text'].astype(str)
-            self.y = self.df['iata_code'].astype(str)
+            self.y = self.y.astype(str)
             
             # Display class distribution
             class_counts = self.y.value_counts()
@@ -171,21 +192,62 @@ class IATAModelTrainer:
         """Prepare training and testing datasets."""
         self.logger.info("Preparing train/test split")
         
+        # Check if stratification is possible
+        unique_classes = len(self.y.unique())
+        total_samples = len(self.y)
+        test_samples = int(total_samples * test_size)
+        
+        # Adjust test_size if needed for stratification
+        use_stratify = True
+        if test_samples < unique_classes:
+            # Can't use stratification if test set would be smaller than number of classes
+            # Adjust test_size to have at least 2 samples per class in test set
+            min_test_size = max(0.1, (unique_classes * 2) / total_samples)
+            if min_test_size > 0.5:
+                # Too many classes for stratification, disable it
+                use_stratify = False
+                self.logger.warning(f"Disabling stratification: {unique_classes} classes with {total_samples} samples")
+            else:
+                test_size = min_test_size
+                self.logger.info(f"Adjusted test_size to {test_size:.3f} for stratification")
+        
         # Split the data
-        self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(
-            self.X, self.y, test_size=test_size, random_state=random_state, 
-            stratify=self.y
-        )
+        if use_stratify:
+            try:
+                self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(
+                    self.X, self.y, test_size=test_size, random_state=random_state, 
+                    stratify=self.y
+                )
+            except ValueError as e:
+                self.logger.warning(f"Stratification failed: {e}")
+                self.logger.info("Falling back to random split without stratification")
+                self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(
+                    self.X, self.y, test_size=test_size, random_state=random_state
+                )
+        else:
+            self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(
+                self.X, self.y, test_size=test_size, random_state=random_state
+            )
         
         self.logger.info(f"Training samples: {len(self.X_train)}")
         self.logger.info(f"Testing samples: {len(self.X_test)}")
         
-        # Encode labels
+        # Encode labels - fit on all data to avoid unseen labels in test
         self.label_encoder = LabelEncoder()
-        self.y_train_encoded = self.label_encoder.fit_transform(self.y_train)
+        self.label_encoder.fit(self.y)  # Fit on all labels to include all classes
+        self.y_train_encoded = self.label_encoder.transform(self.y_train)
         self.y_test_encoded = self.label_encoder.transform(self.y_test)
         
+        # Check for class imbalance
+        classes_in_train = set(self.y_train)
+        classes_in_test = set(self.y_test)
+        missing_in_train = classes_in_test - classes_in_train
+        if missing_in_train:
+            self.logger.warning(f"Classes only in test set: {missing_in_train}")
+        
         self.logger.info(f"Number of classes: {len(self.label_encoder.classes_)}")
+        self.logger.info(f"Classes in train: {len(classes_in_train)}")
+        self.logger.info(f"Classes in test: {len(classes_in_test)}")
         
     def create_models(self):
         """Create different ML model configurations."""
@@ -277,25 +339,49 @@ class IATAModelTrainer:
                 y_pred = model.predict(self.X_test)
                 accuracy = accuracy_score(self.y_test, y_pred)
                 
-                # Cross-validation score
-                cv_scores = cross_val_score(
-                    model, self.X_train, self.y_train, 
-                    cv=5, scoring='accuracy', n_jobs=-1
-                )
-                cv_mean = cv_scores.mean()
-                cv_std = cv_scores.std()
+                # Cross-validation score - adjust CV folds for small datasets
+                unique_classes = len(set(self.y_train))
+                min_samples_per_class = min([list(self.y_train).count(cls) for cls in set(self.y_train)])
+                cv_folds = min(5, min_samples_per_class, len(self.y_train) // 10)
+                cv_folds = max(2, cv_folds)  # At least 2 folds
+                
+                if cv_folds >= 2:
+                    try:
+                        cv_scores = cross_val_score(
+                            model, self.X_train, self.y_train, 
+                            cv=cv_folds, scoring='accuracy', n_jobs=-1
+                        )
+                        cv_mean = cv_scores.mean()
+                        cv_std = cv_scores.std()
+                    except Exception as cv_e:
+                        self.logger.warning(f"Cross-validation failed for {name}: {cv_e}")
+                        cv_mean = accuracy
+                        cv_std = 0.0
+                else:
+                    # Skip cross-validation for very small datasets
+                    cv_mean = accuracy
+                    cv_std = 0.0
                 
                 # Top-k accuracy (useful for recommendation systems)
-                y_proba = model.predict_proba(self.X_test)
-                top3_accuracy = top_k_accuracy_score(
-                    self.y_test_encoded, y_proba, k=3, 
-                    labels=range(len(self.label_encoder.classes_))
-                )
-                
-                top5_accuracy = top_k_accuracy_score(
-                    self.y_test_encoded, y_proba, k=5,
-                    labels=range(len(self.label_encoder.classes_))
-                )
+                try:
+                    y_proba = model.predict_proba(self.X_test)
+                    # Only use classes that are in both training and test sets for top-k accuracy
+                    classes_in_both = set(self.y_train) & set(self.y_test)
+                    if len(classes_in_both) >= 3:
+                        top3_accuracy = top_k_accuracy_score(
+                            self.y_test_encoded, y_proba, k=min(3, y_proba.shape[1])
+                        )
+                        top5_accuracy = top_k_accuracy_score(
+                            self.y_test_encoded, y_proba, k=min(5, y_proba.shape[1])
+                        )
+                    else:
+                        # For very sparse datasets, use accuracy as fallback
+                        top3_accuracy = accuracy
+                        top5_accuracy = accuracy
+                except Exception as topk_e:
+                    self.logger.warning(f"Top-k accuracy calculation failed for {name}: {topk_e}")
+                    top3_accuracy = accuracy
+                    top5_accuracy = accuracy
                 
                 results[name] = {
                     'accuracy': accuracy,
@@ -365,21 +451,19 @@ class IATAModelTrainer:
         
     def evaluate_by_language(self):
         """Evaluate model performance by language."""
-        self.logger.info("Performance by language:")
+        if not self.language:
+            self.logger.info("Language-specific evaluation skipped (multilingual model)")
+            return
+            
+        self.logger.info(f"Performance for language: {self.language}")
         
-        # Get test indices to map back to original data
-        test_df = self.df.loc[self.X_test.index].copy()
+        # Since we don't have language column in CSV anymore, just show overall performance
         y_pred = self.best_model.predict(self.X_test)
-        test_df['predicted'] = y_pred
-        test_df['correct'] = test_df['iata_code'] == test_df['predicted']
+        accuracy = accuracy_score(self.y_test, y_pred)
         
-        # Calculate accuracy by language
-        lang_accuracy = test_df.groupby('language')['correct'].mean().sort_values(ascending=False)
-        
-        for lang, accuracy in lang_accuracy.items():
-            lang_name = LANGUAGE_NAMES.get(lang, lang)
-            sample_count = (test_df['language'] == lang).sum()
-            self.logger.info(f"  {lang} ({lang_name}): {accuracy:.4f} ({sample_count} samples)")
+        lang_name = LANGUAGE_NAMES.get(self.language, self.language) if 'LANGUAGE_NAMES' in globals() else self.language
+        sample_count = len(self.y_test)
+        self.logger.info(f"  {self.language} ({lang_name}): {accuracy:.4f} ({sample_count} samples)")
     
     def show_sample_predictions(self, n_samples=10):
         """Show sample predictions for manual inspection."""
