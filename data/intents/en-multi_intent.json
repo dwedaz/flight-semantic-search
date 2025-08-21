@@ -1,0 +1,192 @@
+[
+  {
+    "text": "i need help",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "system error",
+    "intent": "complaint",
+    "entities": {}
+  },
+  {
+    "text": "help",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "there's a problem",
+    "intent": "complaint",
+    "entities": {}
+  },
+  {
+    "text": "website down",
+    "intent": "complaint",
+    "entities": {}
+  },
+  {
+    "text": "is my booking confirmed?",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "can you help me?",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "hey",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "check status",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "order status",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "booking status",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "good evening",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "welcome",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "cancel booking",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "good afternoon",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "refund process",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "refund ticket",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "cancel my order",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "tutorial",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "terminal information",
+    "intent": "information",
+    "entities": {}
+  },
+  {
+    "text": "complaint",
+    "intent": "complaint",
+    "entities": {}
+  },
+  {
+    "text": "flight status",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "hello",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "check-in time",
+    "intent": "information",
+    "entities": {}
+  },
+  {
+    "text": "support",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "i don't know how to order",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "good morning",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "baggage info",
+    "intent": "information",
+    "entities": {}
+  },
+  {
+    "text": "where is my ticket?",
+    "intent": "check_status",
+    "entities": {}
+  },
+  {
+    "text": "how to cancel?",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "i want to cancel",
+    "intent": "cancel",
+    "entities": {}
+  },
+  {
+    "text": "hi there",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "greetings",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "how to book a ticket?",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "booking guide",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "how to use this app?",
+    "intent": "help",
+    "entities": {}
+  },
+  {
+    "text": "hi",
+    "intent": "greeting",
+    "entities": {}
+  },
+  {
+    "text": "hello there",
+    "intent": "greeting",
+    "entities": {}
+  }
+]

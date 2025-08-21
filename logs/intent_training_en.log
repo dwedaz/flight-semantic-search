@@ -1,0 +1,101 @@
+2025-08-21 06:30:42,962 - __main__ - INFO - ============================================================
+2025-08-21 06:30:42,962 - __main__ - INFO - 🚀 Intent Classification Training for Language: EN
+2025-08-21 06:30:42,962 - __main__ - INFO - ============================================================
+2025-08-21 06:30:42,962 - __main__ - INFO - Loading intent data for language: en
+2025-08-21 06:30:42,962 - __main__ - ERROR - No intent JSON files found for language 'en' in /Users/macbookprom1/Workspace/search/iata_multilingual/data/intents
+2025-08-21 06:30:42,962 - __main__ - ERROR - Failed to load intent data
+2025-08-21 06:44:28,793 - __main__ - INFO - ============================================================
+2025-08-21 06:44:28,794 - __main__ - INFO - 🚀 Intent Classification Training for Language: EN
+2025-08-21 06:44:28,794 - __main__ - INFO - ============================================================
+2025-08-21 06:44:28,794 - __main__ - INFO - Loading intent data for language: en
+2025-08-21 06:44:28,794 - __main__ - INFO - Found 1 intent JSON files for language 'en':
+2025-08-21 06:44:28,794 - __main__ - INFO -   - en-multi_intent.json
+2025-08-21 06:44:28,794 - __main__ - INFO - Processing: en-multi_intent.json
+2025-08-21 06:44:28,794 - __main__ - INFO -   - Loaded 38 valid entries from en-multi_intent.json
+2025-08-21 06:44:28,794 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:44:28,794 - __main__ - INFO -   - Total utterances: 38
+2025-08-21 06:44:28,794 - __main__ - INFO -   - Unique intents: 6
+2025-08-21 06:44:28,795 - __main__ - INFO - Intent distribution:
+2025-08-21 06:44:28,795 - __main__ - INFO -   - greeting: 10 samples
+2025-08-21 06:44:28,795 - __main__ - INFO -   - help: 9 samples
+2025-08-21 06:44:28,795 - __main__ - INFO -   - check_status: 6 samples
+2025-08-21 06:44:28,795 - __main__ - INFO -   - cancel: 6 samples
+2025-08-21 06:44:28,795 - __main__ - INFO -   - complaint: 4 samples
+2025-08-21 06:44:28,795 - __main__ - INFO -   - information: 3 samples
+2025-08-21 06:44:28,795 - __main__ - INFO - Preparing train/test split...
+2025-08-21 06:44:28,795 - __main__ - WARNING - Some intent classes have insufficient samples for stratified split:
+2025-08-21 06:44:28,795 - __main__ - WARNING -   - complaint: 4 samples (need at least 6)
+2025-08-21 06:44:28,795 - __main__ - WARNING -   - information: 3 samples (need at least 6)
+2025-08-21 06:44:28,795 - __main__ - INFO - Using non-stratified split
+2025-08-21 06:44:28,796 - __main__ - INFO - Training samples: 30
+2025-08-21 06:44:28,796 - __main__ - INFO - Testing samples: 8
+2025-08-21 06:44:28,796 - __main__ - INFO - Training set intent distribution:
+2025-08-21 06:44:28,796 - __main__ - INFO -   - greeting: 8 samples
+2025-08-21 06:44:28,796 - __main__ - INFO -   - help: 7 samples
+2025-08-21 06:44:28,796 - __main__ - INFO -   - check_status: 6 samples
+2025-08-21 06:44:28,796 - __main__ - INFO -   - cancel: 4 samples
+2025-08-21 06:44:28,796 - __main__ - INFO -   - complaint: 3 samples
+2025-08-21 06:44:28,796 - __main__ - INFO -   - information: 2 samples
+2025-08-21 06:44:28,796 - __main__ - INFO - Creating model configurations...
+2025-08-21 06:44:28,796 - __main__ - INFO - Created 4 model configurations
+2025-08-21 06:44:28,796 - __main__ - INFO - Training models with cross-validation...
+2025-08-21 06:44:28,796 - __main__ - INFO - Using 3-fold cross-validation
+2025-08-21 06:44:28,796 - __main__ - INFO - Training logistic_regression...
+2025-08-21 06:44:29,870 - __main__ - INFO - logistic_regression - CV F1 (macro): 0.3159 ± 0.0736
+2025-08-21 06:44:29,870 - __main__ - INFO - Training linear_svm...
+2025-08-21 06:44:30,754 - __main__ - INFO - linear_svm - CV F1 (macro): 0.2937 ± 0.0940
+2025-08-21 06:44:30,754 - __main__ - INFO - Training random_forest...
+2025-08-21 06:44:31,653 - __main__ - INFO - random_forest - CV F1 (macro): 0.2844 ± 0.1042
+2025-08-21 06:44:31,653 - __main__ - INFO - Training naive_bayes...
+2025-08-21 06:44:31,668 - __main__ - INFO - naive_bayes - CV F1 (macro): 0.3159 ± 0.0736
+2025-08-21 06:44:31,668 - __main__ - INFO - Best model: logistic_regression (CV F1: 0.3159)
+2025-08-21 06:44:31,668 - __main__ - INFO - Training best model (logistic_regression) on full training set...
+2025-08-21 06:44:31,678 - __main__ - INFO - Evaluating best model on test set...
+2025-08-21 06:44:31,683 - __main__ - INFO - Test set evaluation results:
+2025-08-21 06:44:31,684 - __main__ - INFO -   - Accuracy: 0.5000
+2025-08-21 06:44:31,684 - __main__ - INFO -   - F1 (macro): 0.2667
+2025-08-21 06:44:31,684 - __main__ - INFO -   - F1 (micro): 0.5000
+2025-08-21 06:44:31,684 - __main__ - INFO -   - F1 (weighted): 0.3333
+2025-08-21 06:44:31,684 - __main__ - INFO -   - Precision (macro): 0.2000
+2025-08-21 06:44:31,684 - __main__ - INFO -   - Recall (macro): 0.4000
+2025-08-21 06:44:31,684 - __main__ - INFO - \nDetailed Classification Report:
+2025-08-21 06:44:31,686 - __main__ - INFO - \n              precision    recall  f1-score   support
+
+      cancel       0.00      0.00      0.00         2
+   complaint       0.00      0.00      0.00         1
+    greeting       0.50      1.00      0.67         2
+        help       0.50      1.00      0.67         2
+ information       0.00      0.00      0.00         1
+
+    accuracy                           0.50         8
+   macro avg       0.20      0.40      0.27         8
+weighted avg       0.25      0.50      0.33         8
+
+2025-08-21 06:44:31,686 - __main__ - INFO - \nSample predictions (first 10):
+2025-08-21 06:44:31,686 - __main__ - INFO -    1. ✓ 'how to book a ticket?'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: help, Predicted: help
+2025-08-21 06:44:31,686 - __main__ - INFO -    2. ✓ 'hi'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: greeting, Predicted: greeting
+2025-08-21 06:44:31,686 - __main__ - INFO -    3. ✗ 'website down'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: complaint, Predicted: greeting
+2025-08-21 06:44:31,686 - __main__ - INFO -    4. ✗ 'cancel booking'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: cancel, Predicted: help
+2025-08-21 06:44:31,686 - __main__ - INFO -    5. ✗ 'i want to cancel'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: cancel, Predicted: help
+2025-08-21 06:44:31,686 - __main__ - INFO -    6. ✓ 'good morning'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: greeting, Predicted: greeting
+2025-08-21 06:44:31,686 - __main__ - INFO -    7. ✓ 'can you help me?'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: help, Predicted: help
+2025-08-21 06:44:31,686 - __main__ - INFO -    8. ✗ 'baggage info'
+2025-08-21 06:44:31,686 - __main__ - INFO -       True: information, Predicted: greeting
+2025-08-21 06:44:31,687 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en.joblib
+2025-08-21 06:44:31,688 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en_metadata.json
+2025-08-21 06:44:31,688 - __main__ - INFO - Timestamped backup saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en_logistic_regression_20250821_064428.joblib
+2025-08-21 06:44:31,688 - __main__ - INFO - ============================================================
+2025-08-21 06:44:31,688 - __main__ - INFO - ✅ Training completed successfully!
+2025-08-21 06:44:31,688 - __main__ - INFO - 📊 Best model: logistic_regression
+2025-08-21 06:44:31,688 - __main__ - INFO - 🎯 CV F1 Score: 0.3159
+2025-08-21 06:44:31,688 - __main__ - INFO - 🎯 Test Accuracy: 0.5000
+2025-08-21 06:44:31,688 - __main__ - INFO - 💾 Model saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en.joblib
+2025-08-21 06:44:31,688 - __main__ - INFO - 📄 Metadata saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en_metadata.json
+2025-08-21 06:44:31,688 - __main__ - INFO - ============================================================

@@ -1,0 +1,71 @@
+{
+  "model_name": "logistic_regression",
+  "language": "en",
+  "timestamp": "20250821_064428",
+  "training_params": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "dataset_info": {
+    "total_samples": 38,
+    "training_samples": 30,
+    "test_samples": 8,
+    "unique_intents": 6,
+    "intent_distribution": {
+      "greeting": 10,
+      "help": 9,
+      "check_status": 6,
+      "cancel": 6,
+      "complaint": 4,
+      "information": 3
+    }
+  },
+  "cross_validation_results": {
+    "logistic_regression": {
+      "cv_scores": [
+        0.42000000000000004,
+        0.26111111111111107,
+        0.26666666666666666
+      ],
+      "cv_mean": 0.31592592592592594,
+      "cv_std": 0.07362642514824243
+    },
+    "linear_svm": {
+      "cv_scores": [
+        0.42000000000000004,
+        0.19444444444444442,
+        0.26666666666666666
+      ],
+      "cv_mean": 0.29370370370370374,
+      "cv_std": 0.09404636512309737
+    },
+    "random_forest": {
+      "cv_scores": [
+        0.42000000000000004,
+        0.16666666666666666,
+        0.26666666666666666
+      ],
+      "cv_mean": 0.28444444444444444,
+      "cv_std": 0.10418407261983152
+    },
+    "naive_bayes": {
+      "cv_scores": [
+        0.42000000000000004,
+        0.26111111111111107,
+        0.26666666666666666
+      ],
+      "cv_mean": 0.31592592592592594,
+      "cv_std": 0.07362642514824243
+    }
+  },
+  "test_evaluation": {
+    "accuracy": 0.5,
+    "f1_macro": 0.26666666666666666,
+    "f1_micro": 0.5,
+    "f1_weighted": 0.3333333333333333,
+    "precision_macro": 0.2,
+    "recall_macro": 0.4
+  },
+  "model_path": "/Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/en.joblib",
+  "created_by": "train_intent.py"
+}

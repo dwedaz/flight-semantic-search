@@ -1,0 +1,467 @@
+2025-08-21 06:28:55,235 - __main__ - INFO - ============================================================
+2025-08-21 06:28:55,235 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 06:28:55,235 - __main__ - INFO - ============================================================
+2025-08-21 06:28:55,235 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 06:28:55,235 - __main__ - INFO - Found 1 intent JSON files for language 'id':
+2025-08-21 06:28:55,235 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 06:28:55,235 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 06:28:55,244 - __main__ - INFO -   - Loaded 5000 valid entries from id-book_flight.json
+2025-08-21 06:28:55,246 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:28:55,247 - __main__ - INFO -   - Total utterances: 5000
+2025-08-21 06:28:55,249 - __main__ - INFO -   - Unique intents: 1
+2025-08-21 06:28:55,249 - __main__ - ERROR - Insufficient intent classes: 1 (minimum 2 required)
+2025-08-21 06:28:55,249 - __main__ - ERROR - Failed to load intent data
+2025-08-21 06:30:14,788 - __main__ - INFO - ============================================================
+2025-08-21 06:30:14,789 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 06:30:14,789 - __main__ - INFO - ============================================================
+2025-08-21 06:30:14,789 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 06:30:14,789 - __main__ - INFO - Found 2 intent JSON files for language 'id':
+2025-08-21 06:30:14,789 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 06:30:14,789 - __main__ - INFO -   - id-multi_intent.json
+2025-08-21 06:30:14,789 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 06:30:14,798 - __main__ - INFO -   - Loaded 5000 valid entries from id-book_flight.json
+2025-08-21 06:30:14,798 - __main__ - INFO - Processing: id-multi_intent.json
+2025-08-21 06:30:14,800 - __main__ - INFO -   - Loaded 1123 valid entries from id-multi_intent.json
+2025-08-21 06:30:14,801 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:30:14,801 - __main__ - INFO -   - Total utterances: 6123
+2025-08-21 06:30:14,801 - __main__ - INFO -   - Unique intents: 9
+2025-08-21 06:30:14,803 - __main__ - INFO - Intent distribution:
+2025-08-21 06:30:14,804 - __main__ - INFO -   - book_flight: 6000 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - information: 17 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - complaint: 16 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - cancel: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - payment: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - check_status: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - help: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - change_booking: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO -   - greeting: 15 samples
+2025-08-21 06:30:14,804 - __main__ - INFO - Preparing train/test split...
+2025-08-21 06:30:14,810 - __main__ - INFO - Training samples: 4898
+2025-08-21 06:30:14,810 - __main__ - INFO - Testing samples: 1225
+2025-08-21 06:30:14,811 - __main__ - INFO - Training set intent distribution:
+2025-08-21 06:30:14,811 - __main__ - INFO -   - book_flight: 4800 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - information: 13 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - complaint: 13 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - greeting: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - change_booking: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - check_status: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - payment: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - help: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO -   - cancel: 12 samples
+2025-08-21 06:30:14,811 - __main__ - INFO - Creating model configurations...
+2025-08-21 06:30:14,811 - __main__ - INFO - Created 4 model configurations
+2025-08-21 06:30:14,811 - __main__ - INFO - Training models with cross-validation...
+2025-08-21 06:30:14,811 - __main__ - INFO - Using 5-fold cross-validation
+2025-08-21 06:30:14,811 - __main__ - INFO - Training logistic_regression...
+2025-08-21 06:30:16,138 - __main__ - INFO - logistic_regression - CV F1 (macro): 0.1100 ± 0.0000
+2025-08-21 06:30:16,139 - __main__ - INFO - Training linear_svm...
+2025-08-21 06:30:17,117 - __main__ - INFO - linear_svm - CV F1 (macro): 0.4325 ± 0.0682
+2025-08-21 06:30:17,117 - __main__ - INFO - Training random_forest...
+2025-08-21 06:30:18,204 - __main__ - INFO - random_forest - CV F1 (macro): 0.4532 ± 0.1046
+2025-08-21 06:30:18,204 - __main__ - INFO - Training naive_bayes...
+2025-08-21 06:30:18,303 - __main__ - INFO - naive_bayes - CV F1 (macro): 0.3643 ± 0.0407
+2025-08-21 06:30:18,303 - __main__ - INFO - Best model: random_forest (CV F1: 0.4532)
+2025-08-21 06:30:18,303 - __main__ - INFO - Training best model (random_forest) on full training set...
+2025-08-21 06:30:18,457 - __main__ - INFO - Evaluating best model on test set...
+2025-08-21 06:30:18,496 - __main__ - INFO - Test set evaluation results:
+2025-08-21 06:30:18,496 - __main__ - INFO -   - Accuracy: 0.9902
+2025-08-21 06:30:18,496 - __main__ - INFO -   - F1 (macro): 0.5222
+2025-08-21 06:30:18,496 - __main__ - INFO -   - F1 (micro): 0.9902
+2025-08-21 06:30:18,496 - __main__ - INFO -   - F1 (weighted): 0.9891
+2025-08-21 06:30:18,496 - __main__ - INFO -   - Precision (macro): 0.5370
+2025-08-21 06:30:18,496 - __main__ - INFO -   - Recall (macro): 0.5556
+2025-08-21 06:30:18,496 - __main__ - INFO - \nDetailed Classification Report:
+2025-08-21 06:30:18,504 - __main__ - INFO - \n                precision    recall  f1-score   support
+
+   book_flight       1.00      1.00      1.00      1200
+        cancel       0.00      0.00      0.00         3
+change_booking       0.67      0.67      0.67         3
+  check_status       0.67      0.67      0.67         3
+     complaint       0.50      0.33      0.40         3
+      greeting       1.00      0.67      0.80         3
+          help       0.67      0.67      0.67         3
+   information       0.33      1.00      0.50         4
+       payment       0.00      0.00      0.00         3
+
+      accuracy                           0.99      1225
+     macro avg       0.54      0.56      0.52      1225
+  weighted avg       0.99      0.99      0.99      1225
+
+2025-08-21 06:30:18,504 - __main__ - INFO - \nSample predictions (first 10):
+2025-08-21 06:30:18,518 - __main__ - INFO -    1. ✓ 'pesan tiket pesawat semarang ke singapura berangkat bulan depan untuk 5 orang dewasa, 5 anak-anak, 2 bayi, kelas business'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,518 - __main__ - INFO -    2. ✓ 'saya tidak tahu cara order'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: help, Predicted: help
+2025-08-21 06:30:18,518 - __main__ - INFO -    3. ✓ 'tolong carikan tiket dari medan ke singapura tanggal minggu depan untuk 3 dewasa, 1 anak, dan 2 bayi kelas business'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,518 - __main__ - INFO -    4. ✓ 'cari penerbangan dari bandung ke singapura tanggal 2026/01/31, 4 dewasa, 2 anak, 2 bayi, kelas premium economy'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,518 - __main__ - INFO -    5. ✓ 'cari penerbangan dari bali ke seoul tanggal besok, 6 dewasa, 6 anak, 6 bayi, kelas business'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,518 - __main__ - INFO -    6. ✓ 'tolong carikan tiket dari makassar ke singapura tanggal bulan depan untuk 7 dewasa, 1 anak, dan 1 bayi kelas business'
+2025-08-21 06:30:18,518 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,519 - __main__ - INFO -    7. ✓ 'tolong carikan tiket dari jakarta ke tokyo tanggal 17-09-2025 untuk 3 dewasa, 2 anak, dan 3 bayi kelas economy'
+2025-08-21 06:30:18,519 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,519 - __main__ - INFO -    8. ✓ 'saya mau pesan tiket surabaya ke hong kong besok untuk 9 dewasa, 5 anak, 6 bayi, kelas economy'
+2025-08-21 06:30:18,519 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,519 - __main__ - INFO -    9. ✓ 'tolong carikan tiket dari surabaya ke bangkok tanggal 19-10-2025 untuk 8 dewasa, 8 anak, dan 0 bayi kelas business'
+2025-08-21 06:30:18,519 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,519 - __main__ - INFO -   10. ✓ 'cari penerbangan dari semarang ke singapura tanggal lusa, 3 dewasa, 1 anak, 1 bayi, kelas economy'
+2025-08-21 06:30:18,519 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:30:18,540 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063014.joblib
+2025-08-21 06:30:18,541 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063014_metadata.json
+2025-08-21 06:30:18,559 - __main__ - INFO - Latest model saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_latest.joblib
+2025-08-21 06:30:18,559 - __main__ - INFO - ============================================================
+2025-08-21 06:30:18,559 - __main__ - INFO - ✅ Training completed successfully!
+2025-08-21 06:30:18,559 - __main__ - INFO - 📊 Best model: random_forest
+2025-08-21 06:30:18,559 - __main__ - INFO - 🎯 CV F1 Score: 0.4532
+2025-08-21 06:30:18,559 - __main__ - INFO - 🎯 Test Accuracy: 0.9902
+2025-08-21 06:30:18,559 - __main__ - INFO - 💾 Model saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063014.joblib
+2025-08-21 06:30:18,559 - __main__ - INFO - 📄 Metadata saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063014_metadata.json
+2025-08-21 06:30:18,559 - __main__ - INFO - ============================================================
+2025-08-21 06:39:25,225 - __main__ - INFO - ============================================================
+2025-08-21 06:39:25,225 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 06:39:25,225 - __main__ - INFO - ============================================================
+2025-08-21 06:39:25,226 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 06:39:25,226 - __main__ - INFO - Found 2 intent JSON files for language 'id':
+2025-08-21 06:39:25,226 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 06:39:25,226 - __main__ - INFO -   - id-multi_intent.json
+2025-08-21 06:39:25,226 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 06:39:25,235 - __main__ - INFO -   - Loaded 5000 valid entries from id-book_flight.json
+2025-08-21 06:39:25,235 - __main__ - INFO - Processing: id-multi_intent.json
+2025-08-21 06:39:25,237 - __main__ - INFO -   - Loaded 1123 valid entries from id-multi_intent.json
+2025-08-21 06:39:25,239 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:39:25,239 - __main__ - INFO -   - Total utterances: 6123
+2025-08-21 06:39:25,241 - __main__ - INFO -   - Unique intents: 9
+2025-08-21 06:39:25,242 - __main__ - INFO - Intent distribution:
+2025-08-21 06:39:25,242 - __main__ - INFO -   - book_flight: 6000 samples
+2025-08-21 06:39:25,242 - __main__ - INFO -   - information: 17 samples
+2025-08-21 06:39:25,242 - __main__ - INFO -   - complaint: 16 samples
+2025-08-21 06:39:25,242 - __main__ - INFO -   - cancel: 15 samples
+2025-08-21 06:39:25,242 - __main__ - INFO -   - payment: 15 samples
+2025-08-21 06:39:25,242 - __main__ - INFO -   - check_status: 15 samples
+2025-08-21 06:39:25,243 - __main__ - INFO -   - help: 15 samples
+2025-08-21 06:39:25,243 - __main__ - INFO -   - change_booking: 15 samples
+2025-08-21 06:39:25,243 - __main__ - INFO -   - greeting: 15 samples
+2025-08-21 06:39:25,243 - __main__ - INFO - Preparing train/test split...
+2025-08-21 06:39:25,249 - __main__ - INFO - Training samples: 4898
+2025-08-21 06:39:25,249 - __main__ - INFO - Testing samples: 1225
+2025-08-21 06:39:25,249 - __main__ - INFO - Training set intent distribution:
+2025-08-21 06:39:25,249 - __main__ - INFO -   - book_flight: 4800 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - information: 13 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - complaint: 13 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - greeting: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - change_booking: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - check_status: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - payment: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - help: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO -   - cancel: 12 samples
+2025-08-21 06:39:25,249 - __main__ - INFO - Creating model configurations...
+2025-08-21 06:39:25,250 - __main__ - INFO - Created 4 model configurations
+2025-08-21 06:39:25,250 - __main__ - INFO - Training models with cross-validation...
+2025-08-21 06:39:25,250 - __main__ - INFO - Using 5-fold cross-validation
+2025-08-21 06:39:25,250 - __main__ - INFO - Training logistic_regression...
+2025-08-21 06:39:26,631 - __main__ - INFO - logistic_regression - CV F1 (macro): 0.1100 ± 0.0000
+2025-08-21 06:39:26,631 - __main__ - INFO - Training linear_svm...
+2025-08-21 06:39:27,587 - __main__ - INFO - linear_svm - CV F1 (macro): 0.4325 ± 0.0682
+2025-08-21 06:39:27,587 - __main__ - INFO - Training random_forest...
+2025-08-21 06:39:28,976 - __main__ - INFO - random_forest - CV F1 (macro): 0.4532 ± 0.1046
+2025-08-21 06:39:28,976 - __main__ - INFO - Training naive_bayes...
+2025-08-21 06:39:29,114 - __main__ - INFO - naive_bayes - CV F1 (macro): 0.3643 ± 0.0407
+2025-08-21 06:39:29,114 - __main__ - INFO - Best model: random_forest (CV F1: 0.4532)
+2025-08-21 06:39:29,114 - __main__ - INFO - Training best model (random_forest) on full training set...
+2025-08-21 06:39:29,273 - __main__ - INFO - Evaluating best model on test set...
+2025-08-21 06:39:29,315 - __main__ - INFO - Test set evaluation results:
+2025-08-21 06:39:29,315 - __main__ - INFO -   - Accuracy: 0.9902
+2025-08-21 06:39:29,315 - __main__ - INFO -   - F1 (macro): 0.5222
+2025-08-21 06:39:29,315 - __main__ - INFO -   - F1 (micro): 0.9902
+2025-08-21 06:39:29,315 - __main__ - INFO -   - F1 (weighted): 0.9891
+2025-08-21 06:39:29,315 - __main__ - INFO -   - Precision (macro): 0.5370
+2025-08-21 06:39:29,315 - __main__ - INFO -   - Recall (macro): 0.5556
+2025-08-21 06:39:29,315 - __main__ - INFO - \nDetailed Classification Report:
+2025-08-21 06:39:29,324 - __main__ - INFO - \n                precision    recall  f1-score   support
+
+   book_flight       1.00      1.00      1.00      1200
+        cancel       0.00      0.00      0.00         3
+change_booking       0.67      0.67      0.67         3
+  check_status       0.67      0.67      0.67         3
+     complaint       0.50      0.33      0.40         3
+      greeting       1.00      0.67      0.80         3
+          help       0.67      0.67      0.67         3
+   information       0.33      1.00      0.50         4
+       payment       0.00      0.00      0.00         3
+
+      accuracy                           0.99      1225
+     macro avg       0.54      0.56      0.52      1225
+  weighted avg       0.99      0.99      0.99      1225
+
+2025-08-21 06:39:29,324 - __main__ - INFO - \nSample predictions (first 10):
+2025-08-21 06:39:29,339 - __main__ - INFO -    1. ✓ 'pesan tiket pesawat semarang ke singapura berangkat bulan depan untuk 5 orang dewasa, 5 anak-anak, 2 bayi, kelas business'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    2. ✓ 'saya tidak tahu cara order'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: help, Predicted: help
+2025-08-21 06:39:29,339 - __main__ - INFO -    3. ✓ 'tolong carikan tiket dari medan ke singapura tanggal minggu depan untuk 3 dewasa, 1 anak, dan 2 bayi kelas business'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    4. ✓ 'cari penerbangan dari bandung ke singapura tanggal 2026/01/31, 4 dewasa, 2 anak, 2 bayi, kelas premium economy'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    5. ✓ 'cari penerbangan dari bali ke seoul tanggal besok, 6 dewasa, 6 anak, 6 bayi, kelas business'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    6. ✓ 'tolong carikan tiket dari makassar ke singapura tanggal bulan depan untuk 7 dewasa, 1 anak, dan 1 bayi kelas business'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    7. ✓ 'tolong carikan tiket dari jakarta ke tokyo tanggal 17-09-2025 untuk 3 dewasa, 2 anak, dan 3 bayi kelas economy'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    8. ✓ 'saya mau pesan tiket surabaya ke hong kong besok untuk 9 dewasa, 5 anak, 6 bayi, kelas economy'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -    9. ✓ 'tolong carikan tiket dari surabaya ke bangkok tanggal 19-10-2025 untuk 8 dewasa, 8 anak, dan 0 bayi kelas business'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,339 - __main__ - INFO -   10. ✓ 'cari penerbangan dari semarang ke singapura tanggal lusa, 3 dewasa, 1 anak, 1 bayi, kelas economy'
+2025-08-21 06:39:29,339 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:39:29,362 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063925.joblib
+2025-08-21 06:39:29,364 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063925_metadata.json
+2025-08-21 06:39:29,384 - __main__ - INFO - Latest model saved as: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_latest.joblib
+2025-08-21 06:39:29,384 - __main__ - INFO - ============================================================
+2025-08-21 06:39:29,384 - __main__ - INFO - ✅ Training completed successfully!
+2025-08-21 06:39:29,384 - __main__ - INFO - 📊 Best model: random_forest
+2025-08-21 06:39:29,384 - __main__ - INFO - 🎯 CV F1 Score: 0.4532
+2025-08-21 06:39:29,384 - __main__ - INFO - 🎯 Test Accuracy: 0.9902
+2025-08-21 06:39:29,384 - __main__ - INFO - 💾 Model saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063925.joblib
+2025-08-21 06:39:29,384 - __main__ - INFO - 📄 Metadata saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/id/intent_id_random_forest_20250821_063925_metadata.json
+2025-08-21 06:39:29,384 - __main__ - INFO - ============================================================
+2025-08-21 06:43:46,184 - __main__ - INFO - ============================================================
+2025-08-21 06:43:46,184 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 06:43:46,184 - __main__ - INFO - ============================================================
+2025-08-21 06:43:46,184 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 06:43:46,184 - __main__ - INFO - Found 2 intent JSON files for language 'id':
+2025-08-21 06:43:46,184 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 06:43:46,184 - __main__ - INFO -   - id-multi_intent.json
+2025-08-21 06:43:46,184 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 06:43:46,193 - __main__ - INFO -   - Loaded 5000 valid entries from id-book_flight.json
+2025-08-21 06:43:46,193 - __main__ - INFO - Processing: id-multi_intent.json
+2025-08-21 06:43:46,196 - __main__ - INFO -   - Loaded 1123 valid entries from id-multi_intent.json
+2025-08-21 06:43:46,197 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:43:46,197 - __main__ - INFO -   - Total utterances: 6123
+2025-08-21 06:43:46,198 - __main__ - INFO -   - Unique intents: 9
+2025-08-21 06:43:46,199 - __main__ - INFO - Intent distribution:
+2025-08-21 06:43:46,199 - __main__ - INFO -   - book_flight: 6000 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - information: 17 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - complaint: 16 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - cancel: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - payment: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - check_status: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - help: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - change_booking: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO -   - greeting: 15 samples
+2025-08-21 06:43:46,199 - __main__ - INFO - Preparing train/test split...
+2025-08-21 06:43:46,203 - __main__ - INFO - Training samples: 4898
+2025-08-21 06:43:46,203 - __main__ - INFO - Testing samples: 1225
+2025-08-21 06:43:46,204 - __main__ - INFO - Training set intent distribution:
+2025-08-21 06:43:46,204 - __main__ - INFO -   - book_flight: 4800 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - information: 13 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - complaint: 13 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - greeting: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - change_booking: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - check_status: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - payment: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - help: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO -   - cancel: 12 samples
+2025-08-21 06:43:46,204 - __main__ - INFO - Creating model configurations...
+2025-08-21 06:43:46,204 - __main__ - INFO - Created 4 model configurations
+2025-08-21 06:43:46,204 - __main__ - INFO - Training models with cross-validation...
+2025-08-21 06:43:46,204 - __main__ - INFO - Using 5-fold cross-validation
+2025-08-21 06:43:46,204 - __main__ - INFO - Training logistic_regression...
+2025-08-21 06:43:47,670 - __main__ - INFO - logistic_regression - CV F1 (macro): 0.1100 ± 0.0000
+2025-08-21 06:43:47,670 - __main__ - INFO - Training linear_svm...
+2025-08-21 06:43:48,729 - __main__ - INFO - linear_svm - CV F1 (macro): 0.4325 ± 0.0682
+2025-08-21 06:43:48,729 - __main__ - INFO - Training random_forest...
+2025-08-21 06:43:49,182 - __main__ - INFO - random_forest - CV F1 (macro): 0.4532 ± 0.1046
+2025-08-21 06:43:49,182 - __main__ - INFO - Training naive_bayes...
+2025-08-21 06:43:49,943 - __main__ - INFO - naive_bayes - CV F1 (macro): 0.3643 ± 0.0407
+2025-08-21 06:43:49,943 - __main__ - INFO - Best model: random_forest (CV F1: 0.4532)
+2025-08-21 06:43:49,943 - __main__ - INFO - Training best model (random_forest) on full training set...
+2025-08-21 06:43:50,107 - __main__ - INFO - Evaluating best model on test set...
+2025-08-21 06:43:50,149 - __main__ - INFO - Test set evaluation results:
+2025-08-21 06:43:50,149 - __main__ - INFO -   - Accuracy: 0.9902
+2025-08-21 06:43:50,149 - __main__ - INFO -   - F1 (macro): 0.5222
+2025-08-21 06:43:50,149 - __main__ - INFO -   - F1 (micro): 0.9902
+2025-08-21 06:43:50,149 - __main__ - INFO -   - F1 (weighted): 0.9891
+2025-08-21 06:43:50,149 - __main__ - INFO -   - Precision (macro): 0.5370
+2025-08-21 06:43:50,149 - __main__ - INFO -   - Recall (macro): 0.5556
+2025-08-21 06:43:50,149 - __main__ - INFO - \nDetailed Classification Report:
+2025-08-21 06:43:50,157 - __main__ - INFO - \n                precision    recall  f1-score   support
+
+   book_flight       1.00      1.00      1.00      1200
+        cancel       0.00      0.00      0.00         3
+change_booking       0.67      0.67      0.67         3
+  check_status       0.67      0.67      0.67         3
+     complaint       0.50      0.33      0.40         3
+      greeting       1.00      0.67      0.80         3
+          help       0.67      0.67      0.67         3
+   information       0.33      1.00      0.50         4
+       payment       0.00      0.00      0.00         3
+
+      accuracy                           0.99      1225
+     macro avg       0.54      0.56      0.52      1225
+  weighted avg       0.99      0.99      0.99      1225
+
+2025-08-21 06:43:50,157 - __main__ - INFO - \nSample predictions (first 10):
+2025-08-21 06:43:50,173 - __main__ - INFO -    1. ✓ 'pesan tiket pesawat semarang ke singapura berangkat bulan depan untuk 5 orang dewasa, 5 anak-anak, 2 bayi, kelas business'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    2. ✓ 'saya tidak tahu cara order'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: help, Predicted: help
+2025-08-21 06:43:50,173 - __main__ - INFO -    3. ✓ 'tolong carikan tiket dari medan ke singapura tanggal minggu depan untuk 3 dewasa, 1 anak, dan 2 bayi kelas business'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    4. ✓ 'cari penerbangan dari bandung ke singapura tanggal 2026/01/31, 4 dewasa, 2 anak, 2 bayi, kelas premium economy'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    5. ✓ 'cari penerbangan dari bali ke seoul tanggal besok, 6 dewasa, 6 anak, 6 bayi, kelas business'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    6. ✓ 'tolong carikan tiket dari makassar ke singapura tanggal bulan depan untuk 7 dewasa, 1 anak, dan 1 bayi kelas business'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    7. ✓ 'tolong carikan tiket dari jakarta ke tokyo tanggal 17-09-2025 untuk 3 dewasa, 2 anak, dan 3 bayi kelas economy'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    8. ✓ 'saya mau pesan tiket surabaya ke hong kong besok untuk 9 dewasa, 5 anak, 6 bayi, kelas economy'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -    9. ✓ 'tolong carikan tiket dari surabaya ke bangkok tanggal 19-10-2025 untuk 8 dewasa, 8 anak, dan 0 bayi kelas business'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,173 - __main__ - INFO -   10. ✓ 'cari penerbangan dari semarang ke singapura tanggal lusa, 3 dewasa, 1 anak, 1 bayi, kelas economy'
+2025-08-21 06:43:50,173 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:43:50,202 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id.joblib
+2025-08-21 06:43:50,203 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_metadata.json
+2025-08-21 06:43:50,221 - __main__ - INFO - Timestamped backup saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_random_forest_20250821_064346.joblib
+2025-08-21 06:43:50,221 - __main__ - INFO - ============================================================
+2025-08-21 06:43:50,221 - __main__ - INFO - ✅ Training completed successfully!
+2025-08-21 06:43:50,221 - __main__ - INFO - 📊 Best model: random_forest
+2025-08-21 06:43:50,221 - __main__ - INFO - 🎯 CV F1 Score: 0.4532
+2025-08-21 06:43:50,221 - __main__ - INFO - 🎯 Test Accuracy: 0.9902
+2025-08-21 06:43:50,221 - __main__ - INFO - 💾 Model saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id.joblib
+2025-08-21 06:43:50,221 - __main__ - INFO - 📄 Metadata saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_metadata.json
+2025-08-21 06:43:50,221 - __main__ - INFO - ============================================================
+2025-08-21 06:46:42,902 - __main__ - INFO - ============================================================
+2025-08-21 06:46:42,903 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 06:46:42,903 - __main__ - INFO - ============================================================
+2025-08-21 06:46:42,903 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 06:46:42,903 - __main__ - INFO - Found 2 intent JSON files for language 'id':
+2025-08-21 06:46:42,903 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 06:46:42,903 - __main__ - INFO -   - id-multi_intent.json
+2025-08-21 06:46:42,903 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 06:46:42,912 - __main__ - INFO -   - Loaded 5000 valid entries from id-book_flight.json
+2025-08-21 06:46:42,912 - __main__ - INFO - Processing: id-multi_intent.json
+2025-08-21 06:46:42,914 - __main__ - INFO -   - Loaded 1123 valid entries from id-multi_intent.json
+2025-08-21 06:46:42,915 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 06:46:42,915 - __main__ - INFO -   - Total utterances: 6123
+2025-08-21 06:46:42,916 - __main__ - INFO -   - Unique intents: 9
+2025-08-21 06:46:42,916 - __main__ - INFO - Intent distribution:
+2025-08-21 06:46:42,916 - __main__ - INFO -   - book_flight: 6000 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - information: 17 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - complaint: 16 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - cancel: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - payment: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - check_status: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - help: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - change_booking: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO -   - greeting: 15 samples
+2025-08-21 06:46:42,916 - __main__ - INFO - Preparing train/test split...
+2025-08-21 06:46:42,920 - __main__ - INFO - Training samples: 4286
+2025-08-21 06:46:42,920 - __main__ - INFO - Testing samples: 1837
+2025-08-21 06:46:42,920 - __main__ - INFO - Training set intent distribution:
+2025-08-21 06:46:42,920 - __main__ - INFO -   - book_flight: 4200 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - information: 12 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - complaint: 11 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - change_booking: 11 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - payment: 11 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - cancel: 11 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - help: 10 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - greeting: 10 samples
+2025-08-21 06:46:42,921 - __main__ - INFO -   - check_status: 10 samples
+2025-08-21 06:46:42,921 - __main__ - INFO - Creating model configurations...
+2025-08-21 06:46:42,921 - __main__ - INFO - Created 4 model configurations
+2025-08-21 06:46:42,921 - __main__ - INFO - Training models with cross-validation...
+2025-08-21 06:46:42,921 - __main__ - INFO - Using 5-fold cross-validation
+2025-08-21 06:46:42,921 - __main__ - INFO - Training logistic_regression...
+2025-08-21 06:46:44,308 - __main__ - INFO - logistic_regression - CV F1 (macro): 0.1100 ± 0.0000
+2025-08-21 06:46:44,309 - __main__ - INFO - Training linear_svm...
+2025-08-21 06:46:45,246 - __main__ - INFO - linear_svm - CV F1 (macro): 0.4512 ± 0.0823
+2025-08-21 06:46:45,246 - __main__ - INFO - Training random_forest...
+2025-08-21 06:46:46,303 - __main__ - INFO - random_forest - CV F1 (macro): 0.4468 ± 0.0565
+2025-08-21 06:46:46,303 - __main__ - INFO - Training naive_bayes...
+2025-08-21 06:46:46,393 - __main__ - INFO - naive_bayes - CV F1 (macro): 0.3756 ± 0.0644
+2025-08-21 06:46:46,393 - __main__ - INFO - Best model: linear_svm (CV F1: 0.4512)
+2025-08-21 06:46:46,393 - __main__ - INFO - Training best model (linear_svm) on full training set...
+2025-08-21 06:46:46,526 - __main__ - INFO - Evaluating best model on test set...
+2025-08-21 06:46:46,563 - __main__ - INFO - Test set evaluation results:
+2025-08-21 06:46:46,563 - __main__ - INFO -   - Accuracy: 0.9897
+2025-08-21 06:46:46,563 - __main__ - INFO -   - F1 (macro): 0.5211
+2025-08-21 06:46:46,563 - __main__ - INFO -   - F1 (micro): 0.9897
+2025-08-21 06:46:46,563 - __main__ - INFO -   - F1 (weighted): 0.9894
+2025-08-21 06:46:46,563 - __main__ - INFO -   - Precision (macro): 0.5975
+2025-08-21 06:46:46,563 - __main__ - INFO -   - Recall (macro): 0.5278
+2025-08-21 06:46:46,563 - __main__ - INFO - \nDetailed Classification Report:
+2025-08-21 06:46:46,573 - __main__ - INFO - \n                precision    recall  f1-score   support
+
+   book_flight       1.00      1.00      1.00      1800
+        cancel       0.50      0.25      0.33         4
+change_booking       0.67      0.50      0.57         4
+  check_status       0.60      0.60      0.60         5
+     complaint       0.67      0.40      0.50         5
+      greeting       1.00      0.60      0.75         5
+          help       0.67      0.40      0.50         5
+   information       0.28      1.00      0.43         5
+       payment       0.00      0.00      0.00         4
+
+      accuracy                           0.99      1837
+     macro avg       0.60      0.53      0.52      1837
+  weighted avg       0.99      0.99      0.99      1837
+
+2025-08-21 06:46:46,573 - __main__ - INFO - \nSample predictions (first 10):
+2025-08-21 06:46:46,574 - __main__ - INFO -    1. ✓ 'tolong carikan tiket dari semarang ke tokyo tanggal 20/12/2025 untuk 2 dewasa, 0 anak, dan 0 bayi kelas economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    2. ✓ 'cari penerbangan dari jakarta ke dubai tanggal besok, 4 dewasa, 0 anak, 4 bayi, kelas first'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    3. ✓ 'pesan tiket pesawat bandung ke london berangkat 18/01/2026 untuk 7 orang dewasa, 2 anak-anak, 4 bayi, kelas first'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    4. ✓ 'cari penerbangan dari medan ke london tanggal lusa, 2 dewasa, 0 anak, 1 bayi, kelas premium economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    5. ✓ 'tolong carikan tiket dari bandung ke seoul tanggal minggu depan untuk 4 dewasa, 4 anak, dan 2 bayi kelas economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    6. ✓ 'pesan tiket pesawat yogyakarta ke sydney berangkat minggu depan untuk 4 orang dewasa, 0 anak-anak, 0 bayi, kelas economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    7. ✓ 'saya mau pesan tiket surabaya ke dubai lusa untuk 2 dewasa, 1 anak, 2 bayi, kelas economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    8. ✓ 'pesan tiket pesawat bandung ke tokyo berangkat 2025/12/07 untuk 8 orang dewasa, 6 anak-anak, 2 bayi, kelas business'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -    9. ✓ 'pesan tiket pesawat semarang ke singapura berangkat besok untuk 7 orang dewasa, 5 anak-anak, 2 bayi, kelas first'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,574 - __main__ - INFO -   10. ✓ 'cari penerbangan dari makassar ke singapura tanggal minggu depan, 8 dewasa, 8 anak, 4 bayi, kelas premium economy'
+2025-08-21 06:46:46,574 - __main__ - INFO -       True: book_flight, Predicted: book_flight
+2025-08-21 06:46:46,584 - __main__ - INFO - Model saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id.joblib
+2025-08-21 06:46:46,584 - __main__ - INFO - Metadata saved to: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_metadata.json
+2025-08-21 06:46:46,590 - __main__ - INFO - Timestamped backup saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_linear_svm_20250821_064642.joblib
+2025-08-21 06:46:46,590 - __main__ - INFO - ============================================================
+2025-08-21 06:46:46,590 - __main__ - INFO - ✅ Training completed successfully!
+2025-08-21 06:46:46,590 - __main__ - INFO - 📊 Best model: linear_svm
+2025-08-21 06:46:46,590 - __main__ - INFO - 🎯 CV F1 Score: 0.4512
+2025-08-21 06:46:46,590 - __main__ - INFO - 🎯 Test Accuracy: 0.9897
+2025-08-21 06:46:46,590 - __main__ - INFO - 💾 Model saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id.joblib
+2025-08-21 06:46:46,590 - __main__ - INFO - 📄 Metadata saved: /Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id_metadata.json
+2025-08-21 06:46:46,590 - __main__ - INFO - ============================================================
+2025-08-21 07:40:51,965 - __main__ - INFO - ============================================================
+2025-08-21 07:40:51,965 - __main__ - INFO - 🚀 Intent Classification Training for Language: ID
+2025-08-21 07:40:51,965 - __main__ - INFO - ============================================================
+2025-08-21 07:40:51,965 - __main__ - INFO - Loading intent data for language: id
+2025-08-21 07:40:51,965 - __main__ - INFO - Found 1 intent JSON files for language 'id':
+2025-08-21 07:40:51,966 - __main__ - INFO -   - id-book_flight.json
+2025-08-21 07:40:51,966 - __main__ - INFO - Processing: id-book_flight.json
+2025-08-21 07:40:51,983 - __main__ - INFO -   - Loaded 10000 valid entries from id-book_flight.json
+2025-08-21 07:40:51,987 - __main__ - INFO - Dataset loaded successfully:
+2025-08-21 07:40:51,987 - __main__ - INFO -   - Total utterances: 10000
+2025-08-21 07:40:51,989 - __main__ - INFO -   - Unique intents: 1
+2025-08-21 07:40:51,989 - __main__ - WARNING - Single intent class detected: 1
+2025-08-21 07:40:51,989 - __main__ - INFO - For single-intent training, consider creating a binary classification dataset.
+2025-08-21 07:40:51,989 - __main__ - INFO - Example: Add negative samples with different intents (e.g., 'greeting', 'help', 'cancel')
+2025-08-21 07:40:51,989 - __main__ - INFO - 
+2025-08-21 07:40:51,989 - __main__ - INFO - Suggestions for additional intents:
+2025-08-21 07:40:51,989 - __main__ - INFO -   - greeting: 'halo', 'hi', 'selamat pagi'
+2025-08-21 07:40:51,989 - __main__ - INFO -   - help: 'bantuan', 'tolong', 'cara pesan tiket'
+2025-08-21 07:40:51,989 - __main__ - INFO -   - cancel: 'batal pesanan', 'cancel booking'
+2025-08-21 07:40:51,989 - __main__ - INFO -   - check_status: 'cek status', 'status penerbangan'
+2025-08-21 07:40:51,990 - __main__ - ERROR - Cannot proceed with only 1 intent class. Minimum 2 required.
+2025-08-21 07:40:51,991 - __main__ - ERROR - Failed to load intent data

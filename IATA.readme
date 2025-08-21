@@ -1,0 +1,390 @@
+# IATA Code Prediction CLI Tool
+
+A fast and efficient command-line interface for predicting IATA airport codes from text input using machine learning models with device optimization support.
+
+## Overview
+
+The `iata.py` script provides a focused CLI interface that leverages the `IATAPredictor` library to predict IATA airport codes from various text inputs such as city names, airport names, or location descriptions. It supports multiple languages, device optimization (CPU/GPU/Apple Silicon), and flexible output formats.
+
+## Architecture
+
+```
+iata.py (CLI Interface)
+    ↓
+libs/iata_predictor.py (Core Library)
+    ↓
+models/*.pkl (Trained ML Models)
+```
+
+## Installation & Setup
+
+1. **Prerequisites:**
+   ```bash
+   pip install joblib numpy scikit-learn
+   
+   # Optional GPU support:
+   pip install cuml torch  # For NVIDIA GPU
+   pip install torch      # For Apple Silicon MPS
+   ```
+
+2. **Directory Structure:**
+   ```
+   iata_multilingual/
+   ├── iata.py                    # CLI script
+   ├── libs/
+   │   ├── __init__.py
+   │   └── iata_predictor.py      # Core library
+   └── models/
+       ├── id_iata_model.pkl      # Indonesian model
+       ├── id_iata_model_metadata.json
+       ├── ja_iata_model.pkl      # Japanese model
+       └── ja_iata_model_metadata.json
+   ```
+
+## Usage
+
+### Basic Commands
+
+```bash
+# Basic prediction
+python iata.py "Jakarta"
+
+# Language-specific model
+python iata.py --language=id "Bandara Soekarno-Hatta"
+
+# Multiple predictions
+python iata.py --top-k=3 "Jakarta airport"
+
+# Performance benchmarking
+python iata.py --benchmark --language=id "Jakarta"
+```
+
+### Command Line Options
+
+#### Positional Arguments
+- `text` - Text to predict IATA code for (city name, airport name, etc.)
+
+#### Model Selection
+- `--language`, `-l` - Language-specific model (e.g., `id`, `ja`, `en`)
+- `--model-path` - Custom model file path
+- `--metadata-path` - Custom metadata file path
+
+#### Device Optimization
+- `--device` - Device selection: `auto`, `cpu`, `gpu`, `mps` (default: auto)
+- `--gpu` - Force GPU acceleration (same as `--device=gpu`)
+- `--cpu` - Force CPU usage (same as `--device=cpu`)
+- `--mps` - Use Apple Silicon GPU (same as `--device=mps`)
+
+#### Output Options
+- `--top-k` - Number of top predictions to return (default: 1)
+- `--benchmark` - Include performance metrics in output
+- `--model-info` - Show model information and exit
+- `--check-gpu` - Check GPU availability and exit
+
+## Examples
+
+### 1. Basic Prediction
+```bash
+$ python iata.py "Jakarta"
+{"iata_code": "JKTA", "confidence": 0.543}
+```
+
+### 2. Language-Specific Models
+```bash
+# Indonesian model
+$ python iata.py --language=id "Bandara Internasional Soekarno-Hatta"
+{"iata_code": "CGK", "confidence": 0.892}
+
+# Japanese model  
+$ python iata.py --language=ja "成田空港"
+{"iata_code": "NRT", "confidence": 0.967}
+```
+
+### 3. Multiple Predictions
+```bash
+$ python iata.py --top-k=3 "Jakarta airport"
+{
+  "iata_code": "CGK",
+  "confidence": 0.682,
+  "top_predictions": [
+    {"iata_code": "CGK", "confidence": 0.682},
+    {"iata_code": "JKTA", "confidence": 0.259},
+    {"iata_code": "HLP", "confidence": 0.045}
+  ]
+}
+```
+
+### 4. Performance Benchmarking
+```bash
+$ python iata.py --benchmark --language=id "Jakarta"
+{
+  "iata_code": "CGK",
+  "confidence": 0.682,
+  "device": "mps",
+  "load_time": 0.814,
+  "predict_time": 0.003,
+  "model": "id_iata_model.pkl",
+  "num_classes": 263,
+  "language": "id",
+  "model_accuracy": 0.963
+}
+```
+
+### 5. Device Optimization
+```bash
+# Force CPU usage
+$ python iata.py --cpu --language=id "Jakarta"
+
+# Use GPU acceleration (NVIDIA)
+$ python iata.py --gpu --language=id "Jakarta"
+
+# Use Apple Silicon GPU
+$ python iata.py --mps --language=id "Jakarta"
+
+# Auto-detect best device (default)
+$ python iata.py --device=auto --language=id "Jakarta"
+```
+
+### 6. Model Information
+```bash
+$ python iata.py --language=id --model-info
+{
+  "model_info": {
+    "model": "id_iata_model.pkl",
+    "language": "id",
+    "accuracy": 0.963,
+    "num_classes": 263,
+    "device": "mps",
+    "load_time": 0.756
+  },
+  "gpu_availability": {
+    "cuml_available": false,
+    "torch_available": true,
+    "cuda_available": false,
+    "mps_available": true
+  }
+}
+```
+
+### 7. GPU Availability Check
+```bash
+$ python iata.py --check-gpu
+{
+  "cuml_available": false,
+  "torch_available": true,
+  "cuda_available": false,
+  "mps_available": true
+}
+```
+
+## Output Format
+
+All outputs are in JSON format for easy parsing and integration.
+
+### Standard Output
+```json
+{
+  "iata_code": "CGK",
+  "confidence": 0.682
+}
+```
+
+### Multi-prediction Output
+```json
+{
+  "iata_code": "CGK",
+  "confidence": 0.682,
+  "top_predictions": [
+    {"iata_code": "CGK", "confidence": 0.682},
+    {"iata_code": "JKTA", "confidence": 0.259}
+  ]
+}
+```
+
+### Benchmark Output
+```json
+{
+  "iata_code": "CGK",
+  "confidence": 0.682,
+  "device": "mps",
+  "load_time": 0.814,
+  "predict_time": 0.003,
+  "model": "id_iata_model.pkl",
+  "num_classes": 263,
+  "language": "id",
+  "model_accuracy": 0.963,
+  "fallback_mode": false
+}
+```
+
+### Error Output
+```json
+{
+  "error": "Model not found: models/en_iata_model.pkl",
+  "iata_code": null,
+  "confidence": 0.0
+}
+```
+
+## Device Optimization
+
+The tool automatically detects and uses the best available computing device:
+
+### Auto-Detection Priority (--device=auto)
+1. **Apple Silicon (MPS)** - For M1/M2/M3 Macs with PyTorch MPS support
+2. **NVIDIA GPU (CUDA)** - For systems with CUDA-compatible GPUs
+3. **cuML GPU** - For systems with Rapids cuML installed
+4. **CPU** - Fallback for all systems
+
+### Manual Device Selection
+- `--cpu` - Force CPU usage (good for small models, consistent timing)
+- `--gpu` - Force GPU usage (requires CUDA or cuML)
+- `--mps` - Force Apple Silicon GPU (requires M1/M2/M3 Mac)
+
+## Language Support
+
+Currently supported language models:
+
+- **Indonesian (`id`)** - Trained on Indonesian airport and city names
+- **Japanese (`ja`)** - Trained on Japanese airport and city names
+
+### Model Files Required
+For each language, you need:
+- `{language}_iata_model.pkl` - The trained model
+- `{language}_iata_model_metadata.json` - Model metadata
+
+## Performance Optimization
+
+### Tips for Best Performance
+
+1. **Use Language-Specific Models:**
+   ```bash
+   # Better accuracy for Indonesian text
+   python iata.py --language=id "Jakarta"
+   ```
+
+2. **Enable GPU Acceleration:**
+   ```bash
+   # Faster prediction on supported hardware
+   python iata.py --gpu --language=id "Jakarta"
+   ```
+
+3. **Batch Processing:**
+   ```bash
+   # For multiple predictions, use the library directly in Python
+   from libs.iata_predictor import IATAPredictor
+   predictor = IATAPredictor(language='id')
+   results = predictor.predict(['Jakarta', 'Surabaya', 'Bandung'])
+   ```
+
+### Performance Metrics
+
+Typical performance on M2 MacBook Pro:
+- **Model Load Time:** ~0.8 seconds
+- **Single Prediction:** ~0.003 seconds
+- **Batch Prediction (100 items):** ~0.05 seconds
+
+## Integration Examples
+
+### Shell Script Integration
+```bash
+#!/bin/bash
+CITY="$1"
+RESULT=$(python iata.py --language=id "$CITY")
+IATA_CODE=$(echo "$RESULT" | jq -r '.iata_code')
+echo "IATA code for $CITY: $IATA_CODE"
+```
+
+### Python Integration
+```python
+import subprocess
+import json
+
+def get_iata_code(text, language='id'):
+    cmd = ['python', 'iata.py', '--language', language, text]
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    data = json.loads(result.stdout)
+    return data['iata_code'], data['confidence']
+
+# Usage
+code, confidence = get_iata_code('Jakarta', 'id')
+print(f"IATA: {code}, Confidence: {confidence:.3f}")
+```
+
+### Web API Integration
+```python
+from flask import Flask, request, jsonify
+from libs.iata_predictor import IATAPredictor
+
+app = Flask(__name__)
+predictor = IATAPredictor(language='id')
+
+@app.route('/predict', methods=['POST'])
+def predict():
+    text = request.json.get('text')
+    result = predictor.predict(text)
+    return jsonify({
+        'iata_code': result['top_prediction'],
+        'confidence': result['confidence']
+    })
+```
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Model Not Found Error:**
+   ```bash
+   # Train the model first
+   python scripts/train_model.py --language=id
+   ```
+
+2. **Import Error:**
+   ```bash
+   # Check if libs directory exists and has __init__.py
+   ls -la libs/
+   ```
+
+3. **GPU Not Working:**
+   ```bash
+   # Check GPU availability
+   python iata.py --check-gpu
+   ```
+
+4. **Low Accuracy:**
+   ```bash
+   # Use language-specific model for better accuracy
+   python iata.py --language=id "Indonesian text"
+   ```
+
+### Performance Issues
+
+1. **Slow Loading:**
+   - Models load once per script execution
+   - For multiple predictions, use the library directly
+   - Consider model quantization for faster loading
+
+2. **Memory Usage:**
+   - Models consume ~50-100MB RAM
+   - Use `--cpu` for memory-constrained environments
+
+## Contributing
+
+### Adding New Language Support
+
+1. Prepare training data for the new language
+2. Train model using `scripts/train_model.py --language=xx`
+3. Test with the new language:
+   ```bash
+   python iata.py --language=xx "test text"
+   ```
+
+### Model Improvements
+
+- Add more training data for better accuracy
+- Experiment with different ML algorithms
+- Optimize model size for faster loading
+
+## License & Credits
+
+This tool is part of the IATA Multilingual project for fast airport code recognition across multiple languages and computing platforms.

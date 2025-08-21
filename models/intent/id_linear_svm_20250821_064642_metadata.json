@@ -1,0 +1,82 @@
+{
+  "model_name": "linear_svm",
+  "language": "id",
+  "timestamp": "20250821_064642",
+  "training_params": {
+    "test_size": 0.3,
+    "random_state": 42
+  },
+  "dataset_info": {
+    "total_samples": 6123,
+    "training_samples": 4286,
+    "test_samples": 1837,
+    "unique_intents": 9,
+    "intent_distribution": {
+      "book_flight": 6000,
+      "information": 17,
+      "complaint": 16,
+      "cancel": 15,
+      "payment": 15,
+      "check_status": 15,
+      "help": 15,
+      "change_booking": 15,
+      "greeting": 15
+    }
+  },
+  "cross_validation_results": {
+    "logistic_regression": {
+      "cv_scores": [
+        0.1099332548095799,
+        0.10999803574936162,
+        0.10999803574936162,
+        0.10999803574936162,
+        0.10999803574936162
+      ],
+      "cv_mean": 0.10998507956140528,
+      "cv_std": 2.5912375912690023e-05
+    },
+    "linear_svm": {
+      "cv_scores": [
+        0.5332672351113755,
+        0.5648148148148148,
+        0.3675213675213675,
+        0.4172178523953261,
+        0.37340766717621315
+      ],
+      "cv_mean": 0.45124578740381943,
+      "cv_std": 0.08228231119418732
+    },
+    "random_forest": {
+      "cv_scores": [
+        0.5290598290598291,
+        0.4907407407407407,
+        0.3823361823361824,
+        0.39135802469135805,
+        0.4407407407407407
+      ],
+      "cv_mean": 0.44684710351377016,
+      "cv_std": 0.05650410271260158
+    },
+    "naive_bayes": {
+      "cv_scores": [
+        0.4771203155818541,
+        0.42539933298227134,
+        0.33261055259872524,
+        0.3105845181674566,
+        0.332415059687787
+      ],
+      "cv_mean": 0.37562595580361885,
+      "cv_std": 0.06438383214496296
+    }
+  },
+  "test_evaluation": {
+    "accuracy": 0.9896570495372891,
+    "f1_macro": 0.5210605014952842,
+    "f1_micro": 0.9896570495372891,
+    "f1_weighted": 0.989408252946394,
+    "precision_macro": 0.5975308641975308,
+    "recall_macro": 0.5277777777777778
+  },
+  "model_path": "/Users/macbookprom1/Workspace/search/iata_multilingual/models/intent/id.joblib",
+  "created_by": "train_intent.py"
+}
